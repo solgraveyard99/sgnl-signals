@@ -5,7 +5,52 @@
   <link href="https://solgraveyard99.github.io/sgnl-signals/"/>
   <link rel="self" href="https://solgraveyard99.github.io/sgnl-signals/rss.xml"/>
   <id>tag:solgraveyard99.github.io,2026:sgnl-signals</id>
-  <updated>2026-11-28T14:59:41.119Z</updated>
+  <updated>2026-11-28T15:04:41.119Z</updated>
+  <entry>
+    <title>🟠 Concern · First Digital USD (FDUSD)</title>
+    <link href="https://t.me/sgnl_free/35537"/>
+    <id>tag:solgraveyard99.github.io,2026:msg-35537</id>
+    <updated>2026-11-28T15:04:39.867Z</updated>
+    <summary type="text">🟠 Concern · First Digital USD (FDUSD)
+Price: $0.9949  (↓ 0.513% below peg)
+24h change: -0.040%
+Duration: 1255h 46min off-peg
+
+Larger deviation from peg.
+Deviations can come from thin liquidity, redemptions or venue pricing.
+
+Source: CoinGecko cross-exchange avg · Not financial advice</summary>
+  </entry>
+  <entry>
+    <title>🐋 Whale Flow Alert · 3 large moves</title>
+    <link href="https://t.me/sgnl_free/35536"/>
+    <id>tag:solgraveyard99.github.io,2026:msg-35536</id>
+    <updated>2026-11-28T15:03:30.570Z</updated>
+    <summary type="text">🐋 Whale Flow Alert · 3 large moves
+📊 In 6h: 22 $5M+ moves into tracked hot wallets ($501M) · 17 $5M+ moves out of tracked hot wallets ($366M).
+
+📥 50.0M USDC ($50.0M)  →  Coinbase 10  0x28c5b0…
+📤 26926 ETH ($44.4M)  ←  OKX 167  0x9c22a4…
+📥 5000 ETH ($8.2M)  →  Coinbase 10  0x914a91…
+
+last 7 days: $19857M into · $18522M out of tracked hot wallets
+
+Wallet labels: public address lists, unverified. Labels can be wrong.
+A move can be the exchange&apos;s own or a market maker&apos;s wallet, not customer money.
+Not financial advice.</summary>
+  </entry>
+  <entry>
+    <title>⛽🟢 Low gas right now</title>
+    <link href="https://t.me/sgnl_free/35535"/>
+    <id>tag:solgraveyard99.github.io,2026:msg-35535</id>
+    <updated>2026-11-28T14:59:53.506Z</updated>
+    <summary type="text">⛽🟢 Low gas right now
+Fast: 0.052872441 gwei  ·  Safe: 0.047065856 gwei
+
+A cheaper time for routine transactions you already planned, for example revoking old token approvals.
+Never claim an &quot;airdrop&quot; from a link someone sends you.
+Not financial advice.</summary>
+  </entry>
   <entry>
     <title>🐋 Whale Flow Alert · 1 large move</title>
     <link href="https://t.me/sgnl_free/35534"/>
@@ -802,54 +847,5 @@ last 7 days: $20047M into · $18714M out of tracked hot wallets
 Wallet labels: public address lists, unverified. Labels can be wrong.
 A move can be the exchange&apos;s own or a market maker&apos;s wallet, not customer money.
 Not financial advice.</summary>
-  </entry>
-  <entry>
-    <title>🐋 Whale Flow Alert · 1 large move</title>
-    <link href="https://t.me/sgnl_free/35487"/>
-    <id>tag:solgraveyard99.github.io,2026:msg-35487</id>
-    <updated>2026-11-28T08:18:16.932Z</updated>
-    <summary type="text">🐋 Whale Flow Alert · 1 large move
-📊 In 6h: 26 $5M+ moves into tracked hot wallets ($857M) · 27 $5M+ moves out of tracked hot wallets ($663M).
-
-📤 5.1M USDC ($5.1M)  ←  Binance hot 0xce43  0x1be45f…
-
-last 7 days: $20047M into · $18762M out of tracked hot wallets
-
-Wallet labels: public address lists, unverified. Labels can be wrong.
-A move can be the exchange&apos;s own or a market maker&apos;s wallet, not customer money.
-Not financial advice.</summary>
-  </entry>
-  <entry>
-    <title>🐋 Whale Flow Alert · 1 large move</title>
-    <link href="https://t.me/sgnl_free/35486"/>
-    <id>tag:solgraveyard99.github.io,2026:msg-35486</id>
-    <updated>2026-11-28T07:48:16.880Z</updated>
-    <summary type="text">🐋 Whale Flow Alert · 1 large move
-📊 In 6h: 32 $5M+ moves into tracked hot wallets ($934M) · 30 $5M+ moves out of tracked hot wallets ($721M).
-
-📤 28.0M USDT ($28.0M)  ←  OKX 180  0x3b98b9…
-
-last 7 days: $20125M into · $18797M out of tracked hot wallets
-
-Wallet labels: public address lists, unverified. Labels can be wrong.
-A move can be the exchange&apos;s own or a market maker&apos;s wallet, not customer money.
-Not financial advice.</summary>
-  </entry>
-  <entry>
-    <title>🔁 Exchange wallet flow · 1,274,143 USDT (~$1.3M) · 07:40 UTC</title>
-    <link href="https://t.me/sgnl_free/35485"/>
-    <id>tag:solgraveyard99.github.io,2026:msg-35485</id>
-    <updated>2026-11-28T07:46:34.561Z</updated>
-    <summary type="text">🔁 Exchange wallet flow · 1,274,143 USDT (~$1.3M) · 07:40 UTC
-From: 0xf584…d621 · wallet labelled &quot;Market maker&quot; [label: public address list, unverified]
-To: 0xed89…60e7
-Tx: https://etherscan.io/tx/0xb819fa95c34d79a1fa739d3f2c6f4e454f4b47a98cfb402cb51645cab8ceddc5
-Transfers of this wallet seen by this feed in the last 7 days (incl. this one): 2014.
-Exchange and market-maker wallets move funds often for operational reasons; a transfer alone does not show trading.
-
-📲 t.me/sgnl_free
-💬 discord.gg/zYJ9gKRych
-
-On-chain observation, not advice. No real-money trading. No paid mentions. Labels can be wrong.</summary>
   </entry>
 </feed>
