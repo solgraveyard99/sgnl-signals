@@ -5,7 +5,22 @@
   <link href="https://solgraveyard99.github.io/sgnl-signals/"/>
   <link rel="self" href="https://solgraveyard99.github.io/sgnl-signals/rss.xml"/>
   <id>tag:solgraveyard99.github.io,2026:sgnl-signals</id>
-  <updated>2026-11-28T17:14:41.134Z</updated>
+  <updated>2026-11-28T17:19:41.118Z</updated>
+  <entry>
+    <title>🟠 Concern · First Digital USD (FDUSD)</title>
+    <link href="https://t.me/sgnl_free/35548"/>
+    <id>tag:solgraveyard99.github.io,2026:msg-35548</id>
+    <updated>2026-11-28T17:19:40.096Z</updated>
+    <summary type="text">🟠 Concern · First Digital USD (FDUSD)
+Price: $0.9950  (↓ 0.501% below peg)
+24h change: -0.031%
+Duration: 1258h 1min off-peg
+
+Larger deviation from peg.
+Deviations can come from thin liquidity, redemptions or venue pricing.
+
+Source: CoinGecko cross-exchange avg · Not financial advice</summary>
+  </entry>
   <entry>
     <title>🔴 STABLECOIN BURN · DAI</title>
     <link href="https://t.me/sgnl_free/35547"/>
@@ -806,30 +821,5 @@ last 7 days: $19959M into · $18641M out of tracked hot wallets
 Wallet labels: public address lists, unverified. Labels can be wrong.
 A move can be the exchange&apos;s own or a market maker&apos;s wallet, not customer money.
 Not financial advice.</summary>
-  </entry>
-  <entry>
-    <title>📊 Daily on-chain digest — 2026-11-27</title>
-    <link href="https://t.me/sgnl_free/35498"/>
-    <id>tag:solgraveyard99.github.io,2026:msg-35498</id>
-    <updated>2026-11-28T09:00:11.828Z</updated>
-    <summary type="text">📊 Daily on-chain digest — 2026-11-27
-
-Top 5 whale-cluster events:
-• $1014M ← CEX | 54 wallets | 16:34Z
-• $1012M → CEX | 32 wallets | 07:03Z
-• $1009M → CEX | 34 wallets | 07:44Z
-• $1007M → CEX | 35 wallets | 07:23Z
-• $1004M ← CEX | 53 wallets | 16:34Z
-
-Alerts fired (24h):
-• Whale-cluster→CEX: 162
-• Whale-cluster←CEX: 162
-• Whale-large←CEX: 103
-• Whale-large→CEX: 83
-• Rug wallet: 1
-
-All observations timestamped. Methodology public.
-
-#onchain #dailydigest</summary>
   </entry>
 </feed>
