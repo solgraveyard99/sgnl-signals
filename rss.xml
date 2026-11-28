@@ -5,7 +5,23 @@
   <link href="https://solgraveyard99.github.io/sgnl-signals/"/>
   <link rel="self" href="https://solgraveyard99.github.io/sgnl-signals/rss.xml"/>
   <id>tag:solgraveyard99.github.io,2026:sgnl-signals</id>
-  <updated>2026-11-28T23:44:41.144Z</updated>
+  <updated>2026-11-28T23:49:41.142Z</updated>
+  <entry>
+    <title>🐋 Whale Flow Alert · 1 large move</title>
+    <link href="https://t.me/sgnl_free/35564"/>
+    <id>tag:solgraveyard99.github.io,2026:msg-35564</id>
+    <updated>2026-11-28T23:48:46.354Z</updated>
+    <summary type="text">🐋 Whale Flow Alert · 1 large move
+📊 In 6h: 3 $5M+ moves into tracked hot wallets ($23M) · 9 $5M+ moves out of tracked hot wallets ($103M).
+
+📤 5.6M USDC ($5.6M)  ←  Binance hot 0xce43  0x4b10df…
+
+last 7 days: $18284M into · $17320M out of tracked hot wallets
+
+Wallet labels: public address lists, unverified. Labels can be wrong.
+A move can be the exchange&apos;s own or a market maker&apos;s wallet, not customer money.
+Not financial advice.</summary>
+  </entry>
   <entry>
     <title>🐋 Whale Flow Alert · 1 large move</title>
     <link href="https://t.me/sgnl_free/35563"/>
@@ -795,26 +811,5 @@ last 7 days: $19865M into · $18529M out of tracked hot wallets
 Wallet labels: public address lists, unverified. Labels can be wrong.
 A move can be the exchange&apos;s own or a market maker&apos;s wallet, not customer money.
 Not financial advice.</summary>
-  </entry>
-  <entry>
-    <title>💵 Stablecoin Supply Check</title>
-    <link href="https://t.me/sgnl_free/35514"/>
-    <id>tag:solgraveyard99.github.io,2026:msg-35514</id>
-    <updated>2026-11-28T12:01:00.093Z</updated>
-    <summary type="text">💵 Stablecoin Supply Check
-
-Total tracked: $254.9B  (24h: $-736M)
-
-🔴 USDT: $173.52B  ($-107M)
-🟢 USDC: $69.38B  (+$176M)
-⚪ USDe: $4.91B  ($-6M)
-🔴 DAI: $3.72B  ($-807M)
-⚪ USDS: $3.12B  (+$1M)
-⚪ FDUSD: $0.28B  (+$5M)
-
-📊 Net supply Δ24h: -$736M (contraction band). Descriptive only.
-
-Source: DeFiLlama stablecoin supply data.
-Statistical pattern. Not financial advice.</summary>
   </entry>
 </feed>
