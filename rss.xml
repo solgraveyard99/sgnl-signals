@@ -5,7 +5,23 @@
   <link href="https://solgraveyard99.github.io/sgnl-signals/"/>
   <link rel="self" href="https://solgraveyard99.github.io/sgnl-signals/rss.xml"/>
   <id>tag:solgraveyard99.github.io,2026:sgnl-signals</id>
-  <updated>2026-11-28T15:29:41.125Z</updated>
+  <updated>2026-11-28T15:34:41.121Z</updated>
+  <entry>
+    <title>🐋 Whale Flow Alert · 1 large move</title>
+    <link href="https://t.me/sgnl_free/35540"/>
+    <id>tag:solgraveyard99.github.io,2026:msg-35540</id>
+    <updated>2026-11-28T15:33:18.013Z</updated>
+    <summary type="text">🐋 Whale Flow Alert · 1 large move
+📊 In 6h: 24 $5M+ moves into tracked hot wallets ($498M) · 18 $5M+ moves out of tracked hot wallets ($405M).
+
+📥 8.0M USDT ($8.0M)  →  OKX 180  0x14681e…
+
+last 7 days: $19890M into · $18610M out of tracked hot wallets
+
+Wallet labels: public address lists, unverified. Labels can be wrong.
+A move can be the exchange&apos;s own or a market maker&apos;s wallet, not customer money.
+Not financial advice.</summary>
+  </entry>
   <entry>
     <title>🐋 Whale Flow Alert · 1 large move</title>
     <link href="https://t.me/sgnl_free/35539"/>
@@ -830,22 +846,5 @@ last 7 days: $19969M into · $18596M out of tracked hot wallets
 Wallet labels: public address lists, unverified. Labels can be wrong.
 A move can be the exchange&apos;s own or a market maker&apos;s wallet, not customer money.
 Not financial advice.</summary>
-  </entry>
-  <entry>
-    <title>🔁 Exchange wallet flow · 2,403,360 USDT (~$2.4M) · 08:43 UTC</title>
-    <link href="https://t.me/sgnl_free/35490"/>
-    <id>tag:solgraveyard99.github.io,2026:msg-35490</id>
-    <updated>2026-11-28T08:46:37.990Z</updated>
-    <summary type="text">🔁 Exchange wallet flow · 2,403,360 USDT (~$2.4M) · 08:43 UTC
-From: 0xde1c…fe78
-To: 0xf584…d621 · wallet labelled &quot;Market maker&quot; [label: public address list, unverified]
-Tx: https://etherscan.io/tx/0xbd8d6d5b2e3c786259aac120b99a3ec1940a739bc1eb4e607b866ba06ab7059e
-Transfers of this wallet seen by this feed in the last 7 days (incl. this one): 1986.
-Exchange and market-maker wallets move funds often for operational reasons; a transfer alone does not show trading.
-
-📲 t.me/sgnl_free
-💬 discord.gg/zYJ9gKRych
-
-On-chain observation, not advice. No real-money trading. No paid mentions. Labels can be wrong.</summary>
   </entry>
 </feed>
