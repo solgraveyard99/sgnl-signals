@@ -5,7 +5,22 @@
   <link href="https://solgraveyard99.github.io/sgnl-signals/"/>
   <link rel="self" href="https://solgraveyard99.github.io/sgnl-signals/rss.xml"/>
   <id>tag:solgraveyard99.github.io,2026:sgnl-signals</id>
-  <updated>2026-11-28T16:14:41.122Z</updated>
+  <updated>2026-11-28T16:19:41.123Z</updated>
+  <entry>
+    <title>🟠 Concern · First Digital USD (FDUSD)</title>
+    <link href="https://t.me/sgnl_free/35543"/>
+    <id>tag:solgraveyard99.github.io,2026:msg-35543</id>
+    <updated>2026-11-28T16:19:39.854Z</updated>
+    <summary type="text">🟠 Concern · First Digital USD (FDUSD)
+Price: $0.9950  (↓ 0.500% below peg)
+24h change: -0.037%
+Duration: 1257h 1min off-peg
+
+Larger deviation from peg.
+Deviations can come from thin liquidity, redemptions or venue pricing.
+
+Source: CoinGecko cross-exchange avg · Not financial advice</summary>
+  </entry>
   <entry>
     <title>🐋 Whale Flow Alert · 1 large move</title>
     <link href="https://t.me/sgnl_free/35542"/>
@@ -818,23 +833,6 @@ From: 0x690c…91cc
 To: 0xf584…d621 · wallet labelled &quot;Market maker&quot; [label: public address list, unverified]
 Tx: https://etherscan.io/tx/0xf12e0122f4e44962fdc2f7a2e8bbfa63931e26d70f2b95f590c65cd61dbd7983
 Transfers of this wallet seen by this feed in the last 7 days (incl. this one): 1996.
-Exchange and market-maker wallets move funds often for operational reasons; a transfer alone does not show trading.
-
-📲 t.me/sgnl_free
-💬 discord.gg/zYJ9gKRych
-
-On-chain observation, not advice. No real-money trading. No paid mentions. Labels can be wrong.</summary>
-  </entry>
-  <entry>
-    <title>🔁 Exchange wallet flow · 8,777,425 USDC (~$8.8M) · 08:50 UTC</title>
-    <link href="https://t.me/sgnl_free/35493"/>
-    <id>tag:solgraveyard99.github.io,2026:msg-35493</id>
-    <updated>2026-11-28T08:56:37.053Z</updated>
-    <summary type="text">🔁 Exchange wallet flow · 8,777,425 USDC (~$8.8M) · 08:50 UTC
-From: 0xa9d1…3e43
-To: 0xf584…d621 · wallet labelled &quot;Market maker&quot; [label: public address list, unverified]
-Tx: https://etherscan.io/tx/0x2fbd6acac13ab9714650b22dd3e142e4c589562e358bc2a2166d048222c348f5
-Transfers of this wallet seen by this feed in the last 7 days (incl. this one): 1995.
 Exchange and market-maker wallets move funds often for operational reasons; a transfer alone does not show trading.
 
 📲 t.me/sgnl_free
