@@ -5,7 +5,43 @@
   <link href="https://solgraveyard99.github.io/sgnl-signals/"/>
   <link rel="self" href="https://solgraveyard99.github.io/sgnl-signals/rss.xml"/>
   <id>tag:solgraveyard99.github.io,2026:sgnl-signals</id>
-  <updated>2026-11-29T02:44:41.154Z</updated>
+  <updated>2026-11-29T02:49:41.154Z</updated>
+  <entry>
+    <title>⚡ Elevated Jito tip floor</title>
+    <link href="https://t.me/sgnl_free/35597"/>
+    <id>tag:solgraveyard99.github.io,2026:msg-35597</id>
+    <updated>2026-11-29T02:46:55.228Z</updated>
+    <summary type="text">⚡ Elevated Jito tip floor
+
+Landed-bundle tip percentiles right now:
+• 50th: 0.0000 SOL
+• 75th: 0.0000 SOL
+• 95th: 0.0008 SOL
+• 99th: 0.0363 SOL (~$4)
+
+Elevated tips indicate active MEV competition — searchers pricing block space.
+
+Statistical pattern. Not financial advice.
+
+#Solana #MEV #onchain</summary>
+  </entry>
+  <entry>
+    <title>🔁 Exchange wallet flow · 1,024,359 USDT (~$1.0M) · 02:38 UTC</title>
+    <link href="https://t.me/sgnl_free/35596"/>
+    <id>tag:solgraveyard99.github.io,2026:msg-35596</id>
+    <updated>2026-11-29T02:46:39.606Z</updated>
+    <summary type="text">🔁 Exchange wallet flow · 1,024,359 USDT (~$1.0M) · 02:38 UTC
+From: 0x6781…6a83
+To: 0xf584…d621 · wallet labelled &quot;Market maker&quot; [label: public address list, unverified]
+Tx: https://etherscan.io/tx/0x8040eadcf329acd8f2d916560bc945a66e192c3973ecc00945c878fd4be3d0be
+Transfers of this wallet seen by this feed in the last 7 days (incl. this one): 2072.
+Exchange and market-maker wallets move funds often for operational reasons; a transfer alone does not show trading.
+
+📲 t.me/sgnl_free
+💬 discord.gg/zYJ9gKRych
+
+On-chain observation, not advice. No real-money trading. No paid mentions. Labels can be wrong.</summary>
+  </entry>
   <entry>
     <title>🐋 Whale Flow Alert · 1 large move</title>
     <link href="https://t.me/sgnl_free/35595"/>
@@ -822,34 +858,5 @@ Larger deviation from peg.
 Deviations can come from thin liquidity, redemptions or venue pricing.
 
 Source: CoinGecko cross-exchange avg · Not financial advice</summary>
-  </entry>
-  <entry>
-    <title>🔴 STABLECOIN BURN · DAI</title>
-    <link href="https://t.me/sgnl_free/35547"/>
-    <id>tag:solgraveyard99.github.io,2026:msg-35547</id>
-    <updated>2026-11-28T17:14:39.567Z</updated>
-    <summary type="text">🔴 STABLECOIN BURN · DAI
-Supply change 24h: -$809M
-New supply: $3.72B
-
-Net supply contraction event. Descriptive observation only.
-
-Statistical pattern. Not financial advice.</summary>
-  </entry>
-  <entry>
-    <title>🐋 Whale Flow Alert · 1 large move</title>
-    <link href="https://t.me/sgnl_free/35546"/>
-    <id>tag:solgraveyard99.github.io,2026:msg-35546</id>
-    <updated>2026-11-28T17:03:23.778Z</updated>
-    <summary type="text">🐋 Whale Flow Alert · 1 large move
-📊 In 6h: 22 $5M+ moves into tracked hot wallets ($414M) · 16 $5M+ moves out of tracked hot wallets ($360M).
-
-📥 29.0M USDC ($29.0M)  →  Coinbase Prime 1  0xbd05d8…
-
-last 7 days: $19804M into · $18537M out of tracked hot wallets
-
-Wallet labels: public address lists, unverified. Labels can be wrong.
-A move can be the exchange&apos;s own or a market maker&apos;s wallet, not customer money.
-Not financial advice.</summary>
   </entry>
 </feed>
