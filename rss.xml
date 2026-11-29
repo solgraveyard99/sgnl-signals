@@ -5,7 +5,21 @@
   <link href="https://solgraveyard99.github.io/sgnl-signals/"/>
   <link rel="self" href="https://solgraveyard99.github.io/sgnl-signals/rss.xml"/>
   <id>tag:solgraveyard99.github.io,2026:sgnl-signals</id>
-  <updated>2026-11-29T13:39:41.196Z</updated>
+  <updated>2026-11-29T13:44:41.213Z</updated>
+  <entry>
+    <title>⛽ Gas Check · 24h</title>
+    <link href="https://t.me/sgnl_free/35637"/>
+    <id>tag:solgraveyard99.github.io,2026:msg-35637</id>
+    <updated>2026-11-29T13:44:40.467Z</updated>
+    <summary type="text">⛽ Gas Check · 24h
+
+Right now: 0.09719856 gwei (fast)  ·  🟢 cheap
+Safe: 0.088362328  ·  Propose: 0.088362328  ·  BaseFee: 0.0884
+
+24h range: 0.04–0.20 gwei  (avg 0.06)
+
+Simple transfer cost now: ~$0.0051</summary>
+  </entry>
   <entry>
     <title>🐋 Whale Flow Alert · 1 large move</title>
     <link href="https://t.me/sgnl_free/35636"/>
@@ -823,23 +837,5 @@ last 7 days: $18043M into · $17161M out of tracked hot wallets
 Wallet labels: public address lists, unverified. Labels can be wrong.
 A move can be the exchange&apos;s own or a market maker&apos;s wallet, not customer money.
 Not financial advice.</summary>
-  </entry>
-  <entry>
-    <title>⚡ Large options flow</title>
-    <link href="https://t.me/sgnl_free/35587"/>
-    <id>tag:solgraveyard99.github.io,2026:msg-35587</id>
-    <updated>2026-11-29T01:49:35.366Z</updated>
-    <summary type="text">⚡ Large options flow
-
-BTC Put — strike $46000 — expiry 26FEB27
-Direction: SELL
-Notional: ~$592K
-Contracts: 10
-Implied vol: 57.8%
-Venue: Deribit
-
-Statistical pattern. Not financial advice.
-
-#options #BTC #derivatives</summary>
   </entry>
 </feed>
