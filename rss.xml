@@ -5,7 +5,23 @@
   <link href="https://solgraveyard99.github.io/sgnl-signals/"/>
   <link rel="self" href="https://solgraveyard99.github.io/sgnl-signals/rss.xml"/>
   <id>tag:solgraveyard99.github.io,2026:sgnl-signals</id>
-  <updated>2026-11-29T23:04:41.232Z</updated>
+  <updated>2026-11-29T23:09:41.232Z</updated>
+  <entry>
+    <title>🐋 Whale Flow Alert · 1 large move</title>
+    <link href="https://t.me/sgnl_free/35673"/>
+    <id>tag:solgraveyard99.github.io,2026:msg-35673</id>
+    <updated>2026-11-29T23:08:17.362Z</updated>
+    <summary type="text">🐋 Whale Flow Alert · 1 large move
+📊 In 6h: 6 $5M+ moves into tracked hot wallets ($74M) · 10 $5M+ moves out of tracked hot wallets ($180M).
+
+📤 50.0M USDC ($50.0M)  ←  Coinbase 10  0xc0a2bc…
+
+last 7 days: $17093M into · $16177M out of tracked hot wallets
+
+Wallet labels: public address lists, unverified. Labels can be wrong.
+A move can be the exchange&apos;s own or a market maker&apos;s wallet, not customer money.
+Not financial advice.</summary>
+  </entry>
   <entry>
     <title>🟠 Concern · First Digital USD (FDUSD)</title>
     <link href="https://t.me/sgnl_free/35672"/>
@@ -788,23 +804,5 @@ Cross-DEX yesterday medians:
 
 Source: live Solana RPC + Jupiter/Raydium/Orca quotes
 Fees change in seconds. DYOR before tx.</summary>
-  </entry>
-  <entry>
-    <title>📊 4 inflow-heavy observations detected</title>
-    <link href="https://t.me/sgnl_free/35623"/>
-    <id>tag:solgraveyard99.github.io,2026:msg-35623</id>
-    <updated>2026-11-29T11:54:51.149Z</updated>
-    <summary type="text">📊 4 inflow-heavy observations detected
-Sample: 4 concurrent observations · $155M total flow.
-
-Top observations (by size):
-• 🐋 Whale deposit cluster: 5 moves, $93M to exchanges
-• 🐋 Large deposit: $42M USDT → Binance hot 0x690c
-• 🐋 Large deposit: $20M USDT → Binance hot 0x690c
-• 🚨 Depeg concern: FDUSD at $0.9950
-
-Opposing flow: $50M (filtered — minority)
-
-Statistical pattern. Not financial advice.</summary>
   </entry>
 </feed>
