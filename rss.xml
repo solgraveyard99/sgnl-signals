@@ -5,7 +5,22 @@
   <link href="https://solgraveyard99.github.io/sgnl-signals/"/>
   <link rel="self" href="https://solgraveyard99.github.io/sgnl-signals/rss.xml"/>
   <id>tag:solgraveyard99.github.io,2026:sgnl-signals</id>
-  <updated>2026-11-29T06:59:41.177Z</updated>
+  <updated>2026-11-29T07:04:41.166Z</updated>
+  <entry>
+    <title>🟠 Concern · First Digital USD (FDUSD)</title>
+    <link href="https://t.me/sgnl_free/35610"/>
+    <id>tag:solgraveyard99.github.io,2026:msg-35610</id>
+    <updated>2026-11-29T07:04:39.997Z</updated>
+    <summary type="text">🟠 Concern · First Digital USD (FDUSD)
+Price: $0.9950  (↓ 0.503% below peg)
+24h change: -0.008%
+Duration: 1271h 46min off-peg
+
+Larger deviation from peg.
+Deviations can come from thin liquidity, redemptions or venue pricing.
+
+Source: CoinGecko cross-exchange avg · Not financial advice</summary>
+  </entry>
   <entry>
     <title>🐋 Whale Flow Alert · 1 large move</title>
     <link href="https://t.me/sgnl_free/35609"/>
@@ -842,26 +857,6 @@ last 7 days: $18343M into · $17344M out of tracked hot wallets
 
 Wallet labels: public address lists, unverified. Labels can be wrong.
 A move can be the exchange&apos;s own or a market maker&apos;s wallet, not customer money.
-Not financial advice.</summary>
-  </entry>
-  <entry>
-    <title>💰 STABLECOIN YIELD · 17.1% APY</title>
-    <link href="https://t.me/sgnl_free/35560"/>
-    <id>tag:solgraveyard99.github.io,2026:msg-35560</id>
-    <updated>2026-11-28T23:14:42.960Z</updated>
-    <summary type="text">💰 STABLECOIN YIELD · 17.1% APY
-veranta / USDC on Base
-Base: 17.1%  ·  Rewards: n/a  ·  TVL: $9.4M
-
-Quoted APY is 10.1 points above a 7% lending benchmark.
-
-✅ real base yield (mostly not reward-token inflated)
-
-⚠️ TVL &lt; $10M (thin liquidity)
-⚠️ protocol not on the established list; audit status not checked here
-
-Pool details: https://defillama.com/yields/pool/ae3397ed-1f0f-4aa4-ab62-44413ea8cd9e
-
 Not financial advice.</summary>
   </entry>
 </feed>
