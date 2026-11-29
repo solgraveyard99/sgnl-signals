@@ -5,7 +5,23 @@
   <link href="https://solgraveyard99.github.io/sgnl-signals/"/>
   <link rel="self" href="https://solgraveyard99.github.io/sgnl-signals/rss.xml"/>
   <id>tag:solgraveyard99.github.io,2026:sgnl-signals</id>
-  <updated>2026-11-29T07:39:41.167Z</updated>
+  <updated>2026-11-29T07:44:41.174Z</updated>
+  <entry>
+    <title>🐋 Whale Flow Alert · 1 large move</title>
+    <link href="https://t.me/sgnl_free/35612"/>
+    <id>tag:solgraveyard99.github.io,2026:msg-35612</id>
+    <updated>2026-11-29T07:43:30.836Z</updated>
+    <summary type="text">🐋 Whale Flow Alert · 1 large move
+📊 In 6h: 6 $5M+ moves into tracked hot wallets ($121M) · 10 $5M+ moves out of tracked hot wallets ($120M).
+
+📤 6.0M USDT ($6.0M)  ←  Bybit 25  0x549d83…
+
+last 7 days: $17953M into · $16866M out of tracked hot wallets
+
+Wallet labels: public address lists, unverified. Labels can be wrong.
+A move can be the exchange&apos;s own or a market maker&apos;s wallet, not customer money.
+Not financial advice.</summary>
+  </entry>
   <entry>
     <title>🟠 ETH STAKING DROUGHT</title>
     <link href="https://t.me/sgnl_free/35611"/>
@@ -836,23 +852,5 @@ last 7 days: $18277M into · $17320M out of tracked hot wallets
 Wallet labels: public address lists, unverified. Labels can be wrong.
 A move can be the exchange&apos;s own or a market maker&apos;s wallet, not customer money.
 Not financial advice.</summary>
-  </entry>
-  <entry>
-    <title>📊 4 outflow-heavy observations detected</title>
-    <link href="https://t.me/sgnl_free/35562"/>
-    <id>tag:solgraveyard99.github.io,2026:msg-35562</id>
-    <updated>2026-11-28T23:24:53.237Z</updated>
-    <summary type="text">📊 4 outflow-heavy observations detected
-Sample: 4 concurrent observations · $231M total flow.
-
-Top observations (by size):
-• 🐋 Whale withdrawal cluster: 13 moves, $175M off exchanges
-• 🐋 Large withdrawal: $19M USDC ← Binance hot 0xce43
-• 🐋 Large withdrawal: $18M USDC ← Binance hot 0xce43
-• 🐋 Large withdrawal: $17M USDC ← Binance hot 0xce43
-
-Opposing flow: $66M (filtered — minority)
-
-Statistical pattern. Not financial advice.</summary>
   </entry>
 </feed>
