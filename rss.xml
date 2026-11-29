@@ -5,7 +5,44 @@
   <link href="https://solgraveyard99.github.io/sgnl-signals/"/>
   <link rel="self" href="https://solgraveyard99.github.io/sgnl-signals/rss.xml"/>
   <id>tag:solgraveyard99.github.io,2026:sgnl-signals</id>
-  <updated>2026-11-29T12:59:41.190Z</updated>
+  <updated>2026-11-29T13:04:41.203Z</updated>
+  <entry>
+    <title>🌅 Morning Brief · 2026-11-29</title>
+    <link href="https://t.me/sgnl_free/35631"/>
+    <id>tag:solgraveyard99.github.io,2026:msg-35631</id>
+    <updated>2026-11-29T13:04:39.850Z</updated>
+    <summary type="text">🌅 Morning Brief · 2026-11-29
+
+🐋 Whale flow (24h)
+86 large moves · net +$221M 📥 toward exchanges
+
+⚡ Perp funding snapshot
+BTC ⚪ neutral funding (HL)
+ETH ⚪ neutral funding (HL)
+SOL ⚪ neutral funding (HL)
+
+💰 Top yields right now
+Stables: 32.0% · midas-rwa/USDC @ Ethereum
+ETH/LST: 19.8% · vesper/STETH @ Ethereum
+
+Statistical pattern. Not financial advice.</summary>
+  </entry>
+  <entry>
+    <title>🐋 Whale Flow Alert · 1 large move</title>
+    <link href="https://t.me/sgnl_free/35630"/>
+    <id>tag:solgraveyard99.github.io,2026:msg-35630</id>
+    <updated>2026-11-29T13:03:23.051Z</updated>
+    <summary type="text">🐋 Whale Flow Alert · 1 large move
+📊 In 6h: 7 $5M+ moves into tracked hot wallets ($115M) · 4 $5M+ moves out of tracked hot wallets ($46M).
+
+📥 15.0M USDC ($15.0M)  →  Binance hot 0xce43  0x9a21cf…
+
+last 7 days: $17145M into · $16161M out of tracked hot wallets
+
+Wallet labels: public address lists, unverified. Labels can be wrong.
+A move can be the exchange&apos;s own or a market maker&apos;s wallet, not customer money.
+Not financial advice.</summary>
+  </entry>
   <entry>
     <title>🐋 Whale Flow Alert · 1 large move</title>
     <link href="https://t.me/sgnl_free/35629"/>
@@ -812,42 +849,6 @@ Direction: SELL
 Notional: ~$820K
 Contracts: 500
 Implied vol: 123.7%
-Venue: Deribit
-
-Statistical pattern. Not financial advice.
-
-#options #ETH #derivatives</summary>
-  </entry>
-  <entry>
-    <title>⚡ Large options flow</title>
-    <link href="https://t.me/sgnl_free/35581"/>
-    <id>tag:solgraveyard99.github.io,2026:msg-35581</id>
-    <updated>2026-11-29T01:09:38.337Z</updated>
-    <summary type="text">⚡ Large options flow
-
-ETH Call — strike $1780 — expiry 29NOV26
-Direction: SELL
-Notional: ~$820K
-Contracts: 500
-Implied vol: 122.1%
-Venue: Deribit
-
-Statistical pattern. Not financial advice.
-
-#options #ETH #derivatives</summary>
-  </entry>
-  <entry>
-    <title>⚡ Large options flow</title>
-    <link href="https://t.me/sgnl_free/35580"/>
-    <id>tag:solgraveyard99.github.io,2026:msg-35580</id>
-    <updated>2026-11-29T01:09:37.951Z</updated>
-    <summary type="text">⚡ Large options flow
-
-ETH Call — strike $1780 — expiry 29NOV26
-Direction: SELL
-Notional: ~$820K
-Contracts: 500
-Implied vol: 123.4%
 Venue: Deribit
 
 Statistical pattern. Not financial advice.
