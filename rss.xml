@@ -5,7 +5,58 @@
   <link href="https://solgraveyard99.github.io/sgnl-signals/"/>
   <link rel="self" href="https://solgraveyard99.github.io/sgnl-signals/rss.xml"/>
   <id>tag:solgraveyard99.github.io,2026:sgnl-signals</id>
-  <updated>2026-11-29T08:59:41.175Z</updated>
+  <updated>2026-11-29T09:04:41.175Z</updated>
+  <entry>
+    <title>🟠 Concern · First Digital USD (FDUSD)</title>
+    <link href="https://t.me/sgnl_free/35616"/>
+    <id>tag:solgraveyard99.github.io,2026:msg-35616</id>
+    <updated>2026-11-29T09:04:39.999Z</updated>
+    <summary type="text">🟠 Concern · First Digital USD (FDUSD)
+Price: $0.9950  (↓ 0.503% below peg)
+24h change: -0.013%
+Duration: 1273h 46min off-peg
+
+Larger deviation from peg.
+Deviations can come from thin liquidity, redemptions or venue pricing.
+
+Source: CoinGecko cross-exchange avg · Not financial advice</summary>
+  </entry>
+  <entry>
+    <title>📊 Daily on-chain digest — 2026-11-28</title>
+    <link href="https://t.me/sgnl_free/35615"/>
+    <id>tag:solgraveyard99.github.io,2026:msg-35615</id>
+    <updated>2026-11-29T09:00:07.697Z</updated>
+    <summary type="text">📊 Daily on-chain digest — 2026-11-28
+
+Top 5 whale-cluster events:
+• $979M → CEX | 29 wallets | 11:09Z
+• $979M → CEX | 29 wallets | 11:09Z
+• $967M → CEX | 29 wallets | 11:39Z
+• $929M → CEX | 29 wallets | 09:13Z
+• $914M → CEX | 27 wallets | 10:58Z
+
+Alerts fired (24h):
+• Whale-cluster→CEX: 65
+• Whale-cluster←CEX: 65
+• Whale-large←CEX: 37
+• Whale-large→CEX: 30
+
+All observations timestamped. Methodology public.
+
+#onchain #dailydigest</summary>
+  </entry>
+  <entry>
+    <title>⛽🟢 Low gas right now</title>
+    <link href="https://t.me/sgnl_free/35614"/>
+    <id>tag:solgraveyard99.github.io,2026:msg-35614</id>
+    <updated>2026-11-29T08:59:51.940Z</updated>
+    <summary type="text">⛽🟢 Low gas right now
+Fast: 0.048018926 gwei  ·  Safe: 0.046841466 gwei
+
+A cheaper time for routine transactions you already planned, for example revoking old token approvals.
+Never claim an &quot;airdrop&quot; from a link someone sends you.
+Not financial advice.</summary>
+  </entry>
   <entry>
     <title>🐋 Whale Flow Alert · 3 large moves</title>
     <link href="https://t.me/sgnl_free/35613"/>
@@ -809,50 +860,5 @@ Venue: Deribit
 Statistical pattern. Not financial advice.
 
 #options #BTC #derivatives</summary>
-  </entry>
-  <entry>
-    <title>⚡ Large options flow</title>
-    <link href="https://t.me/sgnl_free/35566"/>
-    <id>tag:solgraveyard99.github.io,2026:msg-35566</id>
-    <updated>2026-11-29T00:04:43.817Z</updated>
-    <summary type="text">⚡ Large options flow
-
-BTC Call — strike $115000 — expiry 25DEC26
-Direction: BUY
-Notional: ~$1009K
-Contracts: 17
-Implied vol: 89.2%
-Venue: Deribit
-
-Statistical pattern. Not financial advice.
-
-#options #BTC #derivatives</summary>
-  </entry>
-  <entry>
-    <title>🌙 SGNL Evening Snapshot</title>
-    <link href="https://t.me/sgnl_free/35565"/>
-    <id>tag:solgraveyard99.github.io,2026:msg-35565</id>
-    <updated>2026-11-29T00:00:26.592Z</updated>
-    <summary type="text">🌙 SGNL Evening Snapshot
-BTC: $59,360 (24h: −0.9%) | SOL: $70.53 (24h: −1.6%)
-Market activity index: 30/100 (low band)
-Next snapshot: 17:00 UTC
-On-chain observation, not advice. No real-money trading. No paid mentions.</summary>
-  </entry>
-  <entry>
-    <title>🐋 Whale Flow Alert · 1 large move</title>
-    <link href="https://t.me/sgnl_free/35564"/>
-    <id>tag:solgraveyard99.github.io,2026:msg-35564</id>
-    <updated>2026-11-28T23:48:46.354Z</updated>
-    <summary type="text">🐋 Whale Flow Alert · 1 large move
-📊 In 6h: 3 $5M+ moves into tracked hot wallets ($23M) · 9 $5M+ moves out of tracked hot wallets ($103M).
-
-📤 5.6M USDC ($5.6M)  ←  Binance hot 0xce43  0x4b10df…
-
-last 7 days: $18284M into · $17320M out of tracked hot wallets
-
-Wallet labels: public address lists, unverified. Labels can be wrong.
-A move can be the exchange&apos;s own or a market maker&apos;s wallet, not customer money.
-Not financial advice.</summary>
   </entry>
 </feed>
