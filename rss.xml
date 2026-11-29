@@ -5,7 +5,24 @@
   <link href="https://solgraveyard99.github.io/sgnl-signals/"/>
   <link rel="self" href="https://solgraveyard99.github.io/sgnl-signals/rss.xml"/>
   <id>tag:solgraveyard99.github.io,2026:sgnl-signals</id>
-  <updated>2026-11-29T23:54:41.241Z</updated>
+  <updated>2026-11-29T23:59:41.225Z</updated>
+  <entry>
+    <title>🔁 Exchange wallet flow · 1,221,435 USDT (~$1.2M) · 23:54 UTC</title>
+    <link href="https://t.me/sgnl_free/35678"/>
+    <id>tag:solgraveyard99.github.io,2026:msg-35678</id>
+    <updated>2026-11-29T23:56:34.912Z</updated>
+    <summary type="text">🔁 Exchange wallet flow · 1,221,435 USDT (~$1.2M) · 23:54 UTC
+From: 0xf584…d621 · wallet labelled &quot;Market maker&quot; [label: public address list, unverified]
+To: 0x76ec…66ed
+Tx: https://etherscan.io/tx/0x647cd318c8693c3f5944f347efea502a38c5286c109587ece8faeb72aca99a31
+Transfers of this wallet seen by this feed in the last 7 days (incl. this one): 2152.
+Exchange and market-maker wallets move funds often for operational reasons; a transfer alone does not show trading.
+
+📲 t.me/sgnl_free
+💬 discord.gg/zYJ9gKRych
+
+On-chain observation, not advice. No real-money trading. No paid mentions. Labels can be wrong.</summary>
+  </entry>
   <entry>
     <title>🔁 Exchange wallet flow · 1,201,806 USDT (~$1.2M) · 23:41 UTC</title>
     <link href="https://t.me/sgnl_free/35677"/>
@@ -782,20 +799,5 @@ last 7 days: $17145M into · $16157M out of tracked hot wallets
 Wallet labels: public address lists, unverified. Labels can be wrong.
 A move can be the exchange&apos;s own or a market maker&apos;s wallet, not customer money.
 Not financial advice.</summary>
-  </entry>
-  <entry>
-    <title>📊 Activity summary · 4 active observations</title>
-    <link href="https://t.me/sgnl_free/35628"/>
-    <id>tag:solgraveyard99.github.io,2026:msg-35628</id>
-    <updated>2026-11-29T12:19:54.960Z</updated>
-    <summary type="text">📊 Activity summary · 4 active observations
-
-Top 4 by size:
-• 🐋 Whale deposit cluster: 6 moves, $100M to exchanges
-• 🐋 Whale withdrawal cluster: 4 moves, $50M off exchanges
-• 🐋 Large deposit: $42M USDT → Binance hot 0x690c
-• 🚨 Depeg concern: FDUSD at $0.9949
-
-On-chain observation, not advice.</summary>
   </entry>
 </feed>
