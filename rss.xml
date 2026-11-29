@@ -5,7 +5,26 @@
   <link href="https://solgraveyard99.github.io/sgnl-signals/"/>
   <link rel="self" href="https://solgraveyard99.github.io/sgnl-signals/rss.xml"/>
   <id>tag:solgraveyard99.github.io,2026:sgnl-signals</id>
-  <updated>2026-11-29T18:14:41.217Z</updated>
+  <updated>2026-11-29T18:19:41.206Z</updated>
+  <entry>
+    <title>💰 STABLECOIN YIELD · 15.2% APY</title>
+    <link href="https://t.me/sgnl_free/35655"/>
+    <id>tag:solgraveyard99.github.io,2026:msg-35655</id>
+    <updated>2026-11-29T18:14:56.868Z</updated>
+    <summary type="text">💰 STABLECOIN YIELD · 15.2% APY
+dolomite / USDC on Ethereum
+Base: 1.9%  ·  Rewards: 13.4%  ·  TVL: $7.0M
+
+Quoted APY is 8.2 points above a 7% lending benchmark.
+
+⚠️ 88% of APY is paid in reward tokens (their price can fall)
+⚠️ TVL &lt; $10M (thin liquidity)
+⚠️ protocol not on the established list; audit status not checked here
+
+Pool details: https://defillama.com/yields/pool/20e45c3e-7de7-4d34-89e7-20858ecdf252
+
+Not financial advice.</summary>
+  </entry>
   <entry>
     <title>🐋 Whale Flow Alert · 1 large move</title>
     <link href="https://t.me/sgnl_free/35654"/>
@@ -796,24 +815,5 @@ Larger deviation from peg.
 Deviations can come from thin liquidity, redemptions or venue pricing.
 
 Source: CoinGecko cross-exchange avg · Not financial advice</summary>
-  </entry>
-  <entry>
-    <title>⚡ Elevated Jito tip floor</title>
-    <link href="https://t.me/sgnl_free/35605"/>
-    <id>tag:solgraveyard99.github.io,2026:msg-35605</id>
-    <updated>2026-11-29T04:40:44.031Z</updated>
-    <summary type="text">⚡ Elevated Jito tip floor
-
-Landed-bundle tip percentiles right now:
-• 50th: 0.0000 SOL
-• 75th: 0.0001 SOL
-• 95th: 0.0105 SOL
-• 99th: 0.0181 SOL (~$2)
-
-Elevated tips indicate active MEV competition — searchers pricing block space.
-
-Statistical pattern. Not financial advice.
-
-#Solana #MEV #onchain</summary>
   </entry>
 </feed>
