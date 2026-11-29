@@ -5,7 +5,23 @@
   <link href="https://solgraveyard99.github.io/sgnl-signals/"/>
   <link rel="self" href="https://solgraveyard99.github.io/sgnl-signals/rss.xml"/>
   <id>tag:solgraveyard99.github.io,2026:sgnl-signals</id>
-  <updated>2026-11-29T21:09:41.223Z</updated>
+  <updated>2026-11-29T21:14:41.227Z</updated>
+  <entry>
+    <title>🐋 Whale Flow Alert · 1 large move</title>
+    <link href="https://t.me/sgnl_free/35664"/>
+    <id>tag:solgraveyard99.github.io,2026:msg-35664</id>
+    <updated>2026-11-29T21:13:17.156Z</updated>
+    <summary type="text">🐋 Whale Flow Alert · 1 large move
+📊 In 6h: 5 $5M+ moves into tracked hot wallets ($42M) · 6 $5M+ moves out of tracked hot wallets ($62M).
+
+📥 10.1M USDC ($10.1M)  →  OKX 233  0x8ebeea…
+
+last 7 days: $17153M into · $16185M out of tracked hot wallets
+
+Wallet labels: public address lists, unverified. Labels can be wrong.
+A move can be the exchange&apos;s own or a market maker&apos;s wallet, not customer money.
+Not financial advice.</summary>
+  </entry>
   <entry>
     <title>🟠 Concern · First Digital USD (FDUSD)</title>
     <link href="https://t.me/sgnl_free/35663"/>
@@ -794,17 +810,5 @@ Alerts fired (24h):
 All observations timestamped. Methodology public.
 
 #onchain #dailydigest</summary>
-  </entry>
-  <entry>
-    <title>⛽🟢 Low gas right now</title>
-    <link href="https://t.me/sgnl_free/35614"/>
-    <id>tag:solgraveyard99.github.io,2026:msg-35614</id>
-    <updated>2026-11-29T08:59:51.940Z</updated>
-    <summary type="text">⛽🟢 Low gas right now
-Fast: 0.048018926 gwei  ·  Safe: 0.046841466 gwei
-
-A cheaper time for routine transactions you already planned, for example revoking old token approvals.
-Never claim an &quot;airdrop&quot; from a link someone sends you.
-Not financial advice.</summary>
   </entry>
 </feed>
