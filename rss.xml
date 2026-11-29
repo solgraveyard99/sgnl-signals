@@ -5,7 +5,23 @@
   <link href="https://solgraveyard99.github.io/sgnl-signals/"/>
   <link rel="self" href="https://solgraveyard99.github.io/sgnl-signals/rss.xml"/>
   <id>tag:solgraveyard99.github.io,2026:sgnl-signals</id>
-  <updated>2026-11-29T23:09:41.232Z</updated>
+  <updated>2026-11-29T23:14:41.229Z</updated>
+  <entry>
+    <title>🐋 Whale Flow Alert · 1 large move</title>
+    <link href="https://t.me/sgnl_free/35674"/>
+    <id>tag:solgraveyard99.github.io,2026:msg-35674</id>
+    <updated>2026-11-29T23:13:17.044Z</updated>
+    <summary type="text">🐋 Whale Flow Alert · 1 large move
+📊 In 6h: 7 $5M+ moves into tracked hot wallets ($122M) · 10 $5M+ moves out of tracked hot wallets ($180M).
+
+📥 48.6M USDC ($48.6M)  →  Coinbase 10  0x5435bc…
+
+last 7 days: $17093M into · $16227M out of tracked hot wallets
+
+Wallet labels: public address lists, unverified. Labels can be wrong.
+A move can be the exchange&apos;s own or a market maker&apos;s wallet, not customer money.
+Not financial advice.</summary>
+  </entry>
   <entry>
     <title>🐋 Whale Flow Alert · 1 large move</title>
     <link href="https://t.me/sgnl_free/35673"/>
@@ -779,30 +795,5 @@ Total tracked: $255.0B  (24h: $-132M)
 
 Source: DeFiLlama stablecoin supply data.
 Statistical pattern. Not financial advice.</summary>
-  </entry>
-  <entry>
-    <title>⛽ Solana Priority Fee Report — 2026-11-28</title>
-    <link href="https://t.me/sgnl_free/35624"/>
-    <id>tag:solgraveyard99.github.io,2026:msg-35624</id>
-    <updated>2026-11-29T12:00:06.832Z</updated>
-    <summary type="text">⛽ Solana Priority Fee Report — 2026-11-28
-
-Yesterday&apos;s Jupiter route fee market (284 samples × 5min):
-  Median: n/a
-  P90:    n/a
-  Max:    n/a
-
-Recommended priority fee tiers (μlamports/CU):
-  Slow (eventual): n/a
-  Medium (~5s):   n/a
-  Fast (high probability): n/a
-
-vs prior 6-day baseline: → 0% (Jupiter median)
-
-Cross-DEX yesterday medians:
-  Jupiter: n/a | Raydium: 27.4K μlamp | Orca: 88.0K μlamp
-
-Source: live Solana RPC + Jupiter/Raydium/Orca quotes
-Fees change in seconds. DYOR before tx.</summary>
   </entry>
 </feed>
