@@ -5,7 +5,69 @@
   <link href="https://solgraveyard99.github.io/sgnl-signals/"/>
   <link rel="self" href="https://solgraveyard99.github.io/sgnl-signals/rss.xml"/>
   <id>tag:solgraveyard99.github.io,2026:sgnl-signals</id>
-  <updated>2026-11-29T11:59:41.183Z</updated>
+  <updated>2026-11-29T12:04:41.196Z</updated>
+  <entry>
+    <title>🐋 Whale Flow Alert · 1 large move</title>
+    <link href="https://t.me/sgnl_free/35626"/>
+    <id>tag:solgraveyard99.github.io,2026:msg-35626</id>
+    <updated>2026-11-29T12:03:17.124Z</updated>
+    <summary type="text">🐋 Whale Flow Alert · 1 large move
+📊 In 6h: 6 $5M+ moves into tracked hot wallets ($100M) · 4 $5M+ moves out of tracked hot wallets ($50M).
+
+📥 4276 ETH ($7.0M)  →  Coinbase Prime 1  0x2ed1c6…
+
+last 7 days: $17138M into · $16157M out of tracked hot wallets
+
+Wallet labels: public address lists, unverified. Labels can be wrong.
+A move can be the exchange&apos;s own or a market maker&apos;s wallet, not customer money.
+Not financial advice.</summary>
+  </entry>
+  <entry>
+    <title>💵 Stablecoin Supply Check</title>
+    <link href="https://t.me/sgnl_free/35625"/>
+    <id>tag:solgraveyard99.github.io,2026:msg-35625</id>
+    <updated>2026-11-29T12:00:47.050Z</updated>
+    <summary type="text">💵 Stablecoin Supply Check
+
+Total tracked: $255.0B  (24h: $-132M)
+
+🔴 USDT: $173.51B  ($-200M)
+⚪ USDC: $69.46B  (+$88M)
+⚪ USDe: $4.91B  ($-17M)
+⚪ DAI: $3.71B  ($-5M)
+⚪ USDS: $3.12B  (+$2M)
+⚪ FDUSD: $0.28B  (+$0M)
+
+📊 Net supply Δ24h: $-132M (near-flat band). Descriptive only.
+
+Source: DeFiLlama stablecoin supply data.
+Statistical pattern. Not financial advice.</summary>
+  </entry>
+  <entry>
+    <title>⛽ Solana Priority Fee Report — 2026-11-28</title>
+    <link href="https://t.me/sgnl_free/35624"/>
+    <id>tag:solgraveyard99.github.io,2026:msg-35624</id>
+    <updated>2026-11-29T12:00:06.832Z</updated>
+    <summary type="text">⛽ Solana Priority Fee Report — 2026-11-28
+
+Yesterday&apos;s Jupiter route fee market (284 samples × 5min):
+  Median: n/a
+  P90:    n/a
+  Max:    n/a
+
+Recommended priority fee tiers (μlamports/CU):
+  Slow (eventual): n/a
+  Medium (~5s):   n/a
+  Fast (high probability): n/a
+
+vs prior 6-day baseline: → 0% (Jupiter median)
+
+Cross-DEX yesterday medians:
+  Jupiter: n/a | Raydium: 27.4K μlamp | Orca: 88.0K μlamp
+
+Source: live Solana RPC + Jupiter/Raydium/Orca quotes
+Fees change in seconds. DYOR before tx.</summary>
+  </entry>
   <entry>
     <title>📊 4 inflow-heavy observations detected</title>
     <link href="https://t.me/sgnl_free/35623"/>
@@ -797,54 +859,5 @@ Elevated tips indicate active MEV competition — searchers pricing block space.
 Statistical pattern. Not financial advice.
 
 #Solana #MEV #onchain</summary>
-  </entry>
-  <entry>
-    <title>🐋 Whale Flow Alert · 1 large move</title>
-    <link href="https://t.me/sgnl_free/35576"/>
-    <id>tag:solgraveyard99.github.io,2026:msg-35576</id>
-    <updated>2026-11-29T00:38:18.857Z</updated>
-    <summary type="text">🐋 Whale Flow Alert · 1 large move
-📊 In 6h: 7 $5M+ moves into tracked hot wallets ($147M) · 10 $5M+ moves out of tracked hot wallets ($129M).
-
-📥 5000 ETH ($8.2M)  →  Kraken: Hot Wallet 2  0x9d7a70…
-
-last 7 days: $18248M into · $17274M out of tracked hot wallets
-
-Wallet labels: public address lists, unverified. Labels can be wrong.
-A move can be the exchange&apos;s own or a market maker&apos;s wallet, not customer money.
-Not financial advice.</summary>
-  </entry>
-  <entry>
-    <title>🐋 Whale Flow Alert · 1 large move</title>
-    <link href="https://t.me/sgnl_free/35575"/>
-    <id>tag:solgraveyard99.github.io,2026:msg-35575</id>
-    <updated>2026-11-29T00:23:17.677Z</updated>
-    <summary type="text">🐋 Whale Flow Alert · 1 large move
-📊 In 6h: 7 $5M+ moves into tracked hot wallets ($129M) · 10 $5M+ moves out of tracked hot wallets ($129M).
-
-📥 27.9M USDC ($27.9M)  →  Binance hot 0xce43  0x33fc4c…
-
-last 7 days: $18283M into · $17345M out of tracked hot wallets
-
-Wallet labels: public address lists, unverified. Labels can be wrong.
-A move can be the exchange&apos;s own or a market maker&apos;s wallet, not customer money.
-Not financial advice.</summary>
-  </entry>
-  <entry>
-    <title>📊 Activity summary · 9 active observations</title>
-    <link href="https://t.me/sgnl_free/35574"/>
-    <id>tag:solgraveyard99.github.io,2026:msg-35574</id>
-    <updated>2026-11-29T00:19:40.806Z</updated>
-    <summary type="text">📊 Activity summary · 9 active observations
-
-Top 5 by size:
-• 🐋 Whale withdrawal cluster: 10 moves, $129M off exchanges
-• 🐋 Whale deposit cluster: 6 moves, $101M to exchanges
-• 🐋 Large deposit: $50M USDC → Coinbase 10
-• 🐋 Large deposit: $23M USDC → Binance hot 0xce43
-• 🐋 Large withdrawal: $22M USDC ← Coinbase 10
-…and 4 more
-
-On-chain observation, not advice.</summary>
   </entry>
 </feed>
