@@ -5,7 +5,22 @@
   <link href="https://solgraveyard99.github.io/sgnl-signals/"/>
   <link rel="self" href="https://solgraveyard99.github.io/sgnl-signals/rss.xml"/>
   <id>tag:solgraveyard99.github.io,2026:sgnl-signals</id>
-  <updated>2026-11-29T12:19:41.194Z</updated>
+  <updated>2026-11-29T12:24:41.185Z</updated>
+  <entry>
+    <title>📊 Activity summary · 4 active observations</title>
+    <link href="https://t.me/sgnl_free/35628"/>
+    <id>tag:solgraveyard99.github.io,2026:msg-35628</id>
+    <updated>2026-11-29T12:19:54.960Z</updated>
+    <summary type="text">📊 Activity summary · 4 active observations
+
+Top 4 by size:
+• 🐋 Whale deposit cluster: 6 moves, $100M to exchanges
+• 🐋 Whale withdrawal cluster: 4 moves, $50M off exchanges
+• 🐋 Large deposit: $42M USDT → Binance hot 0x690c
+• 🚨 Depeg concern: FDUSD at $0.9949
+
+On-chain observation, not advice.</summary>
+  </entry>
   <entry>
     <title>🟠 Concern · First Digital USD (FDUSD)</title>
     <link href="https://t.me/sgnl_free/35627"/>
@@ -840,20 +855,5 @@ Venue: Deribit
 Statistical pattern. Not financial advice.
 
 #options #ETH #derivatives</summary>
-  </entry>
-  <entry>
-    <title>🟠 Concern · First Digital USD (FDUSD)</title>
-    <link href="https://t.me/sgnl_free/35578"/>
-    <id>tag:solgraveyard99.github.io,2026:msg-35578</id>
-    <updated>2026-11-29T01:04:40.016Z</updated>
-    <summary type="text">🟠 Concern · First Digital USD (FDUSD)
-Price: $0.9950  (↓ 0.502% below peg)
-24h change: -0.046%
-Duration: 1265h 46min off-peg
-
-Larger deviation from peg.
-Deviations can come from thin liquidity, redemptions or venue pricing.
-
-Source: CoinGecko cross-exchange avg · Not financial advice</summary>
   </entry>
 </feed>
