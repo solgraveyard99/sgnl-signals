@@ -5,7 +5,24 @@
   <link href="https://solgraveyard99.github.io/sgnl-signals/"/>
   <link rel="self" href="https://solgraveyard99.github.io/sgnl-signals/rss.xml"/>
   <id>tag:solgraveyard99.github.io,2026:sgnl-signals</id>
-  <updated>2026-11-29T23:44:41.227Z</updated>
+  <updated>2026-11-29T23:49:41.235Z</updated>
+  <entry>
+    <title>🔁 Exchange wallet flow · 1,201,806 USDT (~$1.2M) · 23:41 UTC</title>
+    <link href="https://t.me/sgnl_free/35677"/>
+    <id>tag:solgraveyard99.github.io,2026:msg-35677</id>
+    <updated>2026-11-29T23:46:36.720Z</updated>
+    <summary type="text">🔁 Exchange wallet flow · 1,201,806 USDT (~$1.2M) · 23:41 UTC
+From: 0xf584…d621 · wallet labelled &quot;Market maker&quot; [label: public address list, unverified]
+To: 0xc7d3…e668
+Tx: https://etherscan.io/tx/0x4544c8833d47ad90321d20e2dbcc510cd8200f03240d5dfda235b77677f4d99b
+Transfers of this wallet seen by this feed in the last 7 days (incl. this one): 2154.
+Exchange and market-maker wallets move funds often for operational reasons; a transfer alone does not show trading.
+
+📲 t.me/sgnl_free
+💬 discord.gg/zYJ9gKRych
+
+On-chain observation, not advice. No real-money trading. No paid mentions. Labels can be wrong.</summary>
+  </entry>
   <entry>
     <title>🐋 Whale Flow Alert · 2 large moves</title>
     <link href="https://t.me/sgnl_free/35676"/>
@@ -780,20 +797,5 @@ Top 4 by size:
 • 🚨 Depeg concern: FDUSD at $0.9949
 
 On-chain observation, not advice.</summary>
-  </entry>
-  <entry>
-    <title>🟠 Concern · First Digital USD (FDUSD)</title>
-    <link href="https://t.me/sgnl_free/35627"/>
-    <id>tag:solgraveyard99.github.io,2026:msg-35627</id>
-    <updated>2026-11-29T12:04:53.399Z</updated>
-    <summary type="text">🟠 Concern · First Digital USD (FDUSD)
-Price: $0.9949  (↓ 0.509% below peg)
-24h change: -0.023%
-Duration: 1276h 46min off-peg
-
-Larger deviation from peg.
-Deviations can come from thin liquidity, redemptions or venue pricing.
-
-Source: CoinGecko cross-exchange avg · Not financial advice</summary>
   </entry>
 </feed>
