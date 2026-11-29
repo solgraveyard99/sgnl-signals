@@ -5,7 +5,26 @@
   <link href="https://solgraveyard99.github.io/sgnl-signals/"/>
   <link rel="self" href="https://solgraveyard99.github.io/sgnl-signals/rss.xml"/>
   <id>tag:solgraveyard99.github.io,2026:sgnl-signals</id>
-  <updated>2026-11-29T20:14:41.225Z</updated>
+  <updated>2026-11-29T20:19:41.214Z</updated>
+  <entry>
+    <title>💰 ETH/LST YIELD · 20.0% APY</title>
+    <link href="https://t.me/sgnl_free/35661"/>
+    <id>tag:solgraveyard99.github.io,2026:msg-35661</id>
+    <updated>2026-11-29T20:14:42.053Z</updated>
+    <summary type="text">💰 ETH/LST YIELD · 20.0% APY
+vesper / STETH on Ethereum
+Base: 20.0%  ·  Rewards: 0.0%  ·  TVL: $10.5M
+
+Quoted APY is 16.0 points above a 4% lending benchmark.
+
+✅ real base yield (mostly not reward-token inflated)
+
+⚠️ protocol not on the established list; audit status not checked here
+
+Pool details: https://defillama.com/yields/pool/9b473092-6f2d-4fe6-af5a-f746b77ef5a0
+
+Not financial advice.</summary>
+  </entry>
   <entry>
     <title>🟠 Concern · First Digital USD (FDUSD)</title>
     <link href="https://t.me/sgnl_free/35660"/>
@@ -794,18 +813,5 @@ last 7 days: $17953M into · $16866M out of tracked hot wallets
 Wallet labels: public address lists, unverified. Labels can be wrong.
 A move can be the exchange&apos;s own or a market maker&apos;s wallet, not customer money.
 Not financial advice.</summary>
-  </entry>
-  <entry>
-    <title>🟠 ETH STAKING DROUGHT</title>
-    <link href="https://t.me/sgnl_free/35611"/>
-    <id>tag:solgraveyard99.github.io,2026:msg-35611</id>
-    <updated>2026-11-29T07:14:24.137Z</updated>
-    <summary type="text">🟠 ETH STAKING DROUGHT
-
-24h inflow collapsed to 5.6K ETH (~175 validators)
-Rate: 17% of 30-day baseline
-ETH price: $1649
-
-Stake inflows have collapsed — could indicate rotation out of ETH, liquidity constraints, or impending regime change. Watch ETH price reaction over next 48h.</summary>
   </entry>
 </feed>
