@@ -5,7 +5,22 @@
   <link href="https://solgraveyard99.github.io/sgnl-signals/"/>
   <link rel="self" href="https://solgraveyard99.github.io/sgnl-signals/rss.xml"/>
   <id>tag:solgraveyard99.github.io,2026:sgnl-signals</id>
-  <updated>2026-11-29T15:04:41.206Z</updated>
+  <updated>2026-11-29T15:09:41.207Z</updated>
+  <entry>
+    <title>🟠 Concern · First Digital USD (FDUSD)</title>
+    <link href="https://t.me/sgnl_free/35646"/>
+    <id>tag:solgraveyard99.github.io,2026:msg-35646</id>
+    <updated>2026-11-29T15:04:53.535Z</updated>
+    <summary type="text">🟠 Concern · First Digital USD (FDUSD)
+Price: $0.9947  (↓ 0.532% below peg)
+24h change: -0.020%
+Duration: 1279h 46min off-peg
+
+Larger deviation from peg.
+Deviations can come from thin liquidity, redemptions or venue pricing.
+
+Source: CoinGecko cross-exchange avg · Not financial advice</summary>
+  </entry>
   <entry>
     <title>🐋 Whale Flow Alert · 1 large move</title>
     <link href="https://t.me/sgnl_free/35645"/>
@@ -810,22 +825,5 @@ Elevated tips indicate active MEV competition — searchers pricing block space.
 Statistical pattern. Not financial advice.
 
 #Solana #MEV #onchain</summary>
-  </entry>
-  <entry>
-    <title>🔁 Exchange wallet flow · 1,024,359 USDT (~$1.0M) · 02:38 UTC</title>
-    <link href="https://t.me/sgnl_free/35596"/>
-    <id>tag:solgraveyard99.github.io,2026:msg-35596</id>
-    <updated>2026-11-29T02:46:39.606Z</updated>
-    <summary type="text">🔁 Exchange wallet flow · 1,024,359 USDT (~$1.0M) · 02:38 UTC
-From: 0x6781…6a83
-To: 0xf584…d621 · wallet labelled &quot;Market maker&quot; [label: public address list, unverified]
-Tx: https://etherscan.io/tx/0x8040eadcf329acd8f2d916560bc945a66e192c3973ecc00945c878fd4be3d0be
-Transfers of this wallet seen by this feed in the last 7 days (incl. this one): 2072.
-Exchange and market-maker wallets move funds often for operational reasons; a transfer alone does not show trading.
-
-📲 t.me/sgnl_free
-💬 discord.gg/zYJ9gKRych
-
-On-chain observation, not advice. No real-money trading. No paid mentions. Labels can be wrong.</summary>
   </entry>
 </feed>
