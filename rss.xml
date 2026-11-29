@@ -5,7 +5,24 @@
   <link href="https://solgraveyard99.github.io/sgnl-signals/"/>
   <link rel="self" href="https://solgraveyard99.github.io/sgnl-signals/rss.xml"/>
   <id>tag:solgraveyard99.github.io,2026:sgnl-signals</id>
-  <updated>2026-11-29T21:24:41.216Z</updated>
+  <updated>2026-11-29T21:29:41.233Z</updated>
+  <entry>
+    <title>🐋 Whale Flow Alert · 2 large moves</title>
+    <link href="https://t.me/sgnl_free/35665"/>
+    <id>tag:solgraveyard99.github.io,2026:msg-35665</id>
+    <updated>2026-11-29T21:28:18.445Z</updated>
+    <summary type="text">🐋 Whale Flow Alert · 2 large moves
+📊 In 6h: 7 $5M+ moves into tracked hot wallets ($77M) · 5 $5M+ moves out of tracked hot wallets ($57M).
+
+📥 19.0M USDC ($19.0M)  →  Coinbase 10  0x748e72…
+📥 15.6M USDC ($15.6M)  →  Coinbase 10  0x14c5cb…
+
+last 7 days: $17063M into · $16185M out of tracked hot wallets
+
+Wallet labels: public address lists, unverified. Labels can be wrong.
+A move can be the exchange&apos;s own or a market maker&apos;s wallet, not customer money.
+Not financial advice.</summary>
+  </entry>
   <entry>
     <title>🐋 Whale Flow Alert · 1 large move</title>
     <link href="https://t.me/sgnl_free/35664"/>
@@ -786,29 +803,5 @@ Larger deviation from peg.
 Deviations can come from thin liquidity, redemptions or venue pricing.
 
 Source: CoinGecko cross-exchange avg · Not financial advice</summary>
-  </entry>
-  <entry>
-    <title>📊 Daily on-chain digest — 2026-11-28</title>
-    <link href="https://t.me/sgnl_free/35615"/>
-    <id>tag:solgraveyard99.github.io,2026:msg-35615</id>
-    <updated>2026-11-29T09:00:07.697Z</updated>
-    <summary type="text">📊 Daily on-chain digest — 2026-11-28
-
-Top 5 whale-cluster events:
-• $979M → CEX | 29 wallets | 11:09Z
-• $979M → CEX | 29 wallets | 11:09Z
-• $967M → CEX | 29 wallets | 11:39Z
-• $929M → CEX | 29 wallets | 09:13Z
-• $914M → CEX | 27 wallets | 10:58Z
-
-Alerts fired (24h):
-• Whale-cluster→CEX: 65
-• Whale-cluster←CEX: 65
-• Whale-large←CEX: 37
-• Whale-large→CEX: 30
-
-All observations timestamped. Methodology public.
-
-#onchain #dailydigest</summary>
   </entry>
 </feed>
