@@ -5,7 +5,22 @@
   <link href="https://solgraveyard99.github.io/sgnl-signals/"/>
   <link rel="self" href="https://solgraveyard99.github.io/sgnl-signals/rss.xml"/>
   <id>tag:solgraveyard99.github.io,2026:sgnl-signals</id>
-  <updated>2026-11-29T13:04:41.203Z</updated>
+  <updated>2026-11-29T13:09:41.199Z</updated>
+  <entry>
+    <title>🟠 Concern · First Digital USD (FDUSD)</title>
+    <link href="https://t.me/sgnl_free/35632"/>
+    <id>tag:solgraveyard99.github.io,2026:msg-35632</id>
+    <updated>2026-11-29T13:04:55.541Z</updated>
+    <summary type="text">🟠 Concern · First Digital USD (FDUSD)
+Price: $0.9949  (↓ 0.515% below peg)
+24h change: -0.001%
+Duration: 1277h 46min off-peg
+
+Larger deviation from peg.
+Deviations can come from thin liquidity, redemptions or venue pricing.
+
+Source: CoinGecko cross-exchange avg · Not financial advice</summary>
+  </entry>
   <entry>
     <title>🌅 Morning Brief · 2026-11-29</title>
     <link href="https://t.me/sgnl_free/35631"/>
@@ -836,23 +851,5 @@ Elevated tips indicate active MEV competition — searchers pricing block space.
 Statistical pattern. Not financial advice.
 
 #Solana #MEV #onchain</summary>
-  </entry>
-  <entry>
-    <title>⚡ Large options flow</title>
-    <link href="https://t.me/sgnl_free/35582"/>
-    <id>tag:solgraveyard99.github.io,2026:msg-35582</id>
-    <updated>2026-11-29T01:14:35.774Z</updated>
-    <summary type="text">⚡ Large options flow
-
-ETH Call — strike $1780 — expiry 29NOV26
-Direction: SELL
-Notional: ~$820K
-Contracts: 500
-Implied vol: 123.7%
-Venue: Deribit
-
-Statistical pattern. Not financial advice.
-
-#options #ETH #derivatives</summary>
   </entry>
 </feed>
