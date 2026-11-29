@@ -5,7 +5,22 @@
   <link href="https://solgraveyard99.github.io/sgnl-signals/"/>
   <link rel="self" href="https://solgraveyard99.github.io/sgnl-signals/rss.xml"/>
   <id>tag:solgraveyard99.github.io,2026:sgnl-signals</id>
-  <updated>2026-11-29T04:49:41.157Z</updated>
+  <updated>2026-11-29T04:54:41.170Z</updated>
+  <entry>
+    <title>🟠 Concern · First Digital USD (FDUSD)</title>
+    <link href="https://t.me/sgnl_free/35606"/>
+    <id>tag:solgraveyard99.github.io,2026:msg-35606</id>
+    <updated>2026-11-29T04:49:42.898Z</updated>
+    <summary type="text">🟠 Concern · First Digital USD (FDUSD)
+Price: $0.9950  (↓ 0.501% below peg)
+24h change: -0.031%
+Duration: 1269h 31min off-peg
+
+Larger deviation from peg.
+Deviations can come from thin liquidity, redemptions or venue pricing.
+
+Source: CoinGecko cross-exchange avg · Not financial advice</summary>
+  </entry>
   <entry>
     <title>⚡ Elevated Jito tip floor</title>
     <link href="https://t.me/sgnl_free/35605"/>
@@ -838,25 +853,6 @@ Fast: 0.045482037 gwei  ·  Safe: 0.044855687 gwei
 
 A cheaper time for routine transactions you already planned, for example revoking old token approvals.
 Never claim an &quot;airdrop&quot; from a link someone sends you.
-Not financial advice.</summary>
-  </entry>
-  <entry>
-    <title>💰 ETH/LST YIELD · 19.4% APY</title>
-    <link href="https://t.me/sgnl_free/35556"/>
-    <id>tag:solgraveyard99.github.io,2026:msg-35556</id>
-    <updated>2026-11-28T20:14:41.950Z</updated>
-    <summary type="text">💰 ETH/LST YIELD · 19.4% APY
-vesper / STETH on Ethereum
-Base: 19.4%  ·  Rewards: 0.0%  ·  TVL: $10.4M
-
-Quoted APY is 15.4 points above a 4% lending benchmark.
-
-✅ real base yield (mostly not reward-token inflated)
-
-⚠️ protocol not on the established list; audit status not checked here
-
-Pool details: https://defillama.com/yields/pool/9b473092-6f2d-4fe6-af5a-f746b77ef5a0
-
 Not financial advice.</summary>
   </entry>
 </feed>
