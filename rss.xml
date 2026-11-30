@@ -5,7 +5,43 @@
   <link href="https://solgraveyard99.github.io/sgnl-signals/"/>
   <link rel="self" href="https://solgraveyard99.github.io/sgnl-signals/rss.xml"/>
   <id>tag:solgraveyard99.github.io,2026:sgnl-signals</id>
-  <updated>2026-11-30T13:04:41.282Z</updated>
+  <updated>2026-11-30T13:09:41.281Z</updated>
+  <entry>
+    <title>🟠 Concern · First Digital USD (FDUSD)</title>
+    <link href="https://t.me/sgnl_free/35792"/>
+    <id>tag:solgraveyard99.github.io,2026:msg-35792</id>
+    <updated>2026-11-30T13:04:53.778Z</updated>
+    <summary type="text">🟠 Concern · First Digital USD (FDUSD)
+Price: $0.9941  (↓ 0.586% below peg)
+24h change: -0.073%
+Duration: 1301h 46min off-peg
+
+Larger deviation from peg.
+Deviations can come from thin liquidity, redemptions or venue pricing.
+
+Source: CoinGecko cross-exchange avg · Not financial advice</summary>
+  </entry>
+  <entry>
+    <title>🌅 Morning Brief · 2026-11-30</title>
+    <link href="https://t.me/sgnl_free/35791"/>
+    <id>tag:solgraveyard99.github.io,2026:msg-35791</id>
+    <updated>2026-11-30T13:04:53.348Z</updated>
+    <summary type="text">🌅 Morning Brief · 2026-11-30
+
+🐋 Whale flow (24h)
+146 large moves · net -$4M balanced
+
+⚡ Perp funding snapshot
+BTC ⚪ neutral funding (HL)
+ETH ⚪ neutral funding (HL)
+SOL ⚪ neutral funding (HL)
+
+💰 Top yields right now
+Stables: 18.3% · midas-rwa/USDC @ Ethereum
+ETH/LST: 20.1% · vesper/STETH @ Ethereum
+
+Statistical pattern. Not financial advice.</summary>
+  </entry>
   <entry>
     <title>🐋 Whale Flow Alert · 3 large moves</title>
     <link href="https://t.me/sgnl_free/35790"/>
@@ -806,42 +842,6 @@ Not financial advice.</summary>
 📥 13.4M USDT ($13.4M)  →  OKX 180  0x6ac38d…
 
 last 7 days: $17115M into · $16171M out of tracked hot wallets
-
-Wallet labels: public address lists, unverified. Labels can be wrong.
-A move can be the exchange&apos;s own or a market maker&apos;s wallet, not customer money.
-Not financial advice.</summary>
-  </entry>
-  <entry>
-    <title>🐋 Whale Flow Alert · 4 large moves</title>
-    <link href="https://t.me/sgnl_free/35742"/>
-    <id>tag:solgraveyard99.github.io,2026:msg-35742</id>
-    <updated>2026-11-30T07:38:17.079Z</updated>
-    <summary type="text">🐋 Whale Flow Alert · 4 large moves
-📊 In 6h: 21 $5M+ moves into tracked hot wallets ($340M) · 25 $5M+ moves out of tracked hot wallets ($312M).
-
-📥 10.0M USDC ($10.0M)  →  Binance hot 0xce43  0x9a21cf…
-📤 9.8M USDT ($9.8M)  ←  OKX 180  0x3b98b9…
-📥 8.0M USDT ($8.0M)  →  OKX 180  0x14681e…
-📥 8.0M USDT ($8.0M)  →  OKX 180  0x14681e…
-
-last 7 days: $17109M into · $16161M out of tracked hot wallets
-
-Wallet labels: public address lists, unverified. Labels can be wrong.
-A move can be the exchange&apos;s own or a market maker&apos;s wallet, not customer money.
-Not financial advice.</summary>
-  </entry>
-  <entry>
-    <title>🐋 Whale Flow Alert · 2 large moves</title>
-    <link href="https://t.me/sgnl_free/35741"/>
-    <id>tag:solgraveyard99.github.io,2026:msg-35741</id>
-    <updated>2026-11-30T07:33:17.116Z</updated>
-    <summary type="text">🐋 Whale Flow Alert · 2 large moves
-📊 In 6h: 18 $5M+ moves into tracked hot wallets ($314M) · 24 $5M+ moves out of tracked hot wallets ($302M).
-
-📤 8.5M USDT ($8.5M)  ←  Binance hot 0x690c  0x87b49a…
-📤 5.0M USDC ($5.0M)  ←  Coinbase 10  0x091d1c…
-
-last 7 days: $17109M into · $16148M out of tracked hot wallets
 
 Wallet labels: public address lists, unverified. Labels can be wrong.
 A move can be the exchange&apos;s own or a market maker&apos;s wallet, not customer money.
