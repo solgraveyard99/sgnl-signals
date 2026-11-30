@@ -5,7 +5,28 @@
   <link href="https://solgraveyard99.github.io/sgnl-signals/"/>
   <link rel="self" href="https://solgraveyard99.github.io/sgnl-signals/rss.xml"/>
   <id>tag:solgraveyard99.github.io,2026:sgnl-signals</id>
-  <updated>2026-11-30T14:49:41.287Z</updated>
+  <updated>2026-11-30T14:54:41.296Z</updated>
+  <entry>
+    <title>🐋 Whale Flow Alert · 6 large moves</title>
+    <link href="https://t.me/sgnl_free/35812"/>
+    <id>tag:solgraveyard99.github.io,2026:msg-35812</id>
+    <updated>2026-11-30T14:53:17.084Z</updated>
+    <summary type="text">🐋 Whale Flow Alert · 6 large moves
+📊 In 6h: 47 $5M+ moves into tracked hot wallets ($774M) · 39 $5M+ moves out of tracked hot wallets ($664M).
+
+📥 17.3M USDC ($17.3M)  →  Binance hot 0xce43  0x46210e…
+📤 9474 ETH ($15.6M)  ←  Coinbase 10  0xc2bf39…
+📤 14.0M USDC ($14.0M)  ←  Binance hot 0xce43  0x4352cc…
+📥 8.0M USDT ($8.0M)  →  OKX 180  0x14681e…
+📥 8.0M USDT ($8.0M)  →  OKX 180  0x14681e…
+…and 1 more
+
+last 7 days: $17054M into · $16169M out of tracked hot wallets
+
+Wallet labels: public address lists, unverified. Labels can be wrong.
+A move can be the exchange&apos;s own or a market maker&apos;s wallet, not customer money.
+Not financial advice.</summary>
+  </entry>
   <entry>
     <title>🐋 Whale Flow Alert · 1 large move</title>
     <link href="https://t.me/sgnl_free/35811"/>
@@ -828,20 +849,5 @@ last 7 days: $16943M into · $15967M out of tracked hot wallets
 Wallet labels: public address lists, unverified. Labels can be wrong.
 A move can be the exchange&apos;s own or a market maker&apos;s wallet, not customer money.
 Not financial advice.</summary>
-  </entry>
-  <entry>
-    <title>🟠 Concern · First Digital USD (FDUSD)</title>
-    <link href="https://t.me/sgnl_free/35762"/>
-    <id>tag:solgraveyard99.github.io,2026:msg-35762</id>
-    <updated>2026-11-30T10:04:53.376Z</updated>
-    <summary type="text">🟠 Concern · First Digital USD (FDUSD)
-Price: $0.9945  (↓ 0.548% below peg)
-24h change: -0.042%
-Duration: 1298h 46min off-peg
-
-Larger deviation from peg.
-Deviations can come from thin liquidity, redemptions or venue pricing.
-
-Source: CoinGecko cross-exchange avg · Not financial advice</summary>
   </entry>
 </feed>
