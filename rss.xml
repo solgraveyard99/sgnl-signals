@@ -5,7 +5,26 @@
   <link href="https://solgraveyard99.github.io/sgnl-signals/"/>
   <link rel="self" href="https://solgraveyard99.github.io/sgnl-signals/rss.xml"/>
   <id>tag:solgraveyard99.github.io,2026:sgnl-signals</id>
-  <updated>2026-11-30T17:14:41.300Z</updated>
+  <updated>2026-11-30T17:19:41.293Z</updated>
+  <entry>
+    <title>🐋 Whale Flow Alert · 4 large moves</title>
+    <link href="https://t.me/sgnl_free/35841"/>
+    <id>tag:solgraveyard99.github.io,2026:msg-35841</id>
+    <updated>2026-11-30T17:18:27.558Z</updated>
+    <summary type="text">🐋 Whale Flow Alert · 4 large moves
+📊 In 6h: 60 $5M+ moves into tracked hot wallets ($968M) · 56 $5M+ moves out of tracked hot wallets ($1096M).
+
+📤 50.0M USDC ($50.0M)  ←  Coinbase 10  0xc0a2bc…
+📥 43.1M USDC ($43.1M)  →  Coinbase 10  0x5435bc…
+📤 14.0M USDC ($14.0M)  ←  Coinbase 10  0x7b63fb…
+📤 5.0M USDC ($5.0M)  ←  Coinbase Prime 1  0xebed6a…
+
+last 7 days: $17118M into · $16010M out of tracked hot wallets
+
+Wallet labels: public address lists, unverified. Labels can be wrong.
+A move can be the exchange&apos;s own or a market maker&apos;s wallet, not customer money.
+Not financial advice.</summary>
+  </entry>
   <entry>
     <title>🐋 Whale Flow Alert · 2 large moves</title>
     <link href="https://t.me/sgnl_free/35840"/>
@@ -823,26 +842,5 @@ Larger deviation from peg.
 Deviations can come from thin liquidity, redemptions or venue pricing.
 
 Source: CoinGecko cross-exchange avg · Not financial advice</summary>
-  </entry>
-  <entry>
-    <title>🌅 Morning Brief · 2026-11-30</title>
-    <link href="https://t.me/sgnl_free/35791"/>
-    <id>tag:solgraveyard99.github.io,2026:msg-35791</id>
-    <updated>2026-11-30T13:04:53.348Z</updated>
-    <summary type="text">🌅 Morning Brief · 2026-11-30
-
-🐋 Whale flow (24h)
-146 large moves · net -$4M balanced
-
-⚡ Perp funding snapshot
-BTC ⚪ neutral funding (HL)
-ETH ⚪ neutral funding (HL)
-SOL ⚪ neutral funding (HL)
-
-💰 Top yields right now
-Stables: 18.3% · midas-rwa/USDC @ Ethereum
-ETH/LST: 20.1% · vesper/STETH @ Ethereum
-
-Statistical pattern. Not financial advice.</summary>
   </entry>
 </feed>
