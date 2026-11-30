@@ -5,7 +5,24 @@
   <link href="https://solgraveyard99.github.io/sgnl-signals/"/>
   <link rel="self" href="https://solgraveyard99.github.io/sgnl-signals/rss.xml"/>
   <id>tag:solgraveyard99.github.io,2026:sgnl-signals</id>
-  <updated>2026-11-30T16:24:41.307Z</updated>
+  <updated>2026-11-30T16:29:41.295Z</updated>
+  <entry>
+    <title>🐋 Whale Flow Alert · 2 large moves</title>
+    <link href="https://t.me/sgnl_free/35832"/>
+    <id>tag:solgraveyard99.github.io,2026:msg-35832</id>
+    <updated>2026-11-30T16:28:20.023Z</updated>
+    <summary type="text">🐋 Whale Flow Alert · 2 large moves
+📊 In 6h: 61 $5M+ moves into tracked hot wallets ($975M) · 54 $5M+ moves out of tracked hot wallets ($1123M).
+
+📤 7.3M USDC ($7.3M)  ←  Coinbase Prime 1  0x021bc7…
+📥 6.5M USDC ($6.5M)  →  Coinbase Prime 1  0x52cebb…
+
+last 7 days: $17058M into · $16153M out of tracked hot wallets
+
+Wallet labels: public address lists, unverified. Labels can be wrong.
+A move can be the exchange&apos;s own or a market maker&apos;s wallet, not customer money.
+Not financial advice.</summary>
+  </entry>
   <entry>
     <title>🐋 Whale Flow Alert · 5 large moves</title>
     <link href="https://t.me/sgnl_free/35831"/>
@@ -829,26 +846,5 @@ last 7 days: $17225M into · $16299M out of tracked hot wallets
 Wallet labels: public address lists, unverified. Labels can be wrong.
 A move can be the exchange&apos;s own or a market maker&apos;s wallet, not customer money.
 Not financial advice.</summary>
-  </entry>
-  <entry>
-    <title>💵 Stablecoin Supply Check</title>
-    <link href="https://t.me/sgnl_free/35782"/>
-    <id>tag:solgraveyard99.github.io,2026:msg-35782</id>
-    <updated>2026-11-30T12:01:00.280Z</updated>
-    <summary type="text">💵 Stablecoin Supply Check
-
-Total tracked: $254.6B  (24h: $-396M)
-
-⚪ USDT: $173.46B  ($-0M)
-🔴 USDC: $69.17B  ($-386M)
-⚪ USDe: $4.92B  (+$9M)
-⚪ DAI: $3.71B  ($-4M)
-⚪ USDS: $3.11B  ($-15M)
-⚪ FDUSD: $0.28B  (+$0M)
-
-📊 Net supply Δ24h: -$396M (contraction band). Descriptive only.
-
-Source: DeFiLlama stablecoin supply data.
-Statistical pattern. Not financial advice.</summary>
   </entry>
 </feed>
