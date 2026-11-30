@@ -5,7 +5,22 @@
   <link href="https://solgraveyard99.github.io/sgnl-signals/"/>
   <link rel="self" href="https://solgraveyard99.github.io/sgnl-signals/rss.xml"/>
   <id>tag:solgraveyard99.github.io,2026:sgnl-signals</id>
-  <updated>2026-11-30T07:59:41.264Z</updated>
+  <updated>2026-11-30T08:04:41.278Z</updated>
+  <entry>
+    <title>🟠 Concern · First Digital USD (FDUSD)</title>
+    <link href="https://t.me/sgnl_free/35746"/>
+    <id>tag:solgraveyard99.github.io,2026:msg-35746</id>
+    <updated>2026-11-30T08:04:40.060Z</updated>
+    <summary type="text">🟠 Concern · First Digital USD (FDUSD)
+Price: $0.9946  (↓ 0.543% below peg)
+24h change: -0.043%
+Duration: 1296h 46min off-peg
+
+Larger deviation from peg.
+Deviations can come from thin liquidity, redemptions or venue pricing.
+
+Source: CoinGecko cross-exchange avg · Not financial advice</summary>
+  </entry>
   <entry>
     <title>🐋 Whale Flow Alert · 2 large moves</title>
     <link href="https://t.me/sgnl_free/35745"/>
@@ -835,22 +850,5 @@ Larger deviation from peg.
 Deviations can come from thin liquidity, redemptions or venue pricing.
 
 Source: CoinGecko cross-exchange avg · Not financial advice</summary>
-  </entry>
-  <entry>
-    <title>🔁 Exchange wallet flow · 1,761,998 USDT (~$1.8M) · 00:37 UTC</title>
-    <link href="https://t.me/sgnl_free/35696"/>
-    <id>tag:solgraveyard99.github.io,2026:msg-35696</id>
-    <updated>2026-11-30T00:46:34.995Z</updated>
-    <summary type="text">🔁 Exchange wallet flow · 1,761,998 USDT (~$1.8M) · 00:37 UTC
-From: 0xf584…d621 · wallet labelled &quot;Market maker&quot; [label: public address list, unverified]
-To: 0xbcd9…a4a9
-Tx: https://etherscan.io/tx/0x65ede98ddf44df7391c155142214d0e57c23ebc718536665b351af6049e22d5a
-Transfers of this wallet seen by this feed in the last 7 days (incl. this one): 2153.
-Exchange and market-maker wallets move funds often for operational reasons; a transfer alone does not show trading.
-
-📲 t.me/sgnl_free
-💬 discord.gg/zYJ9gKRych
-
-On-chain observation, not advice. No real-money trading. No paid mentions. Labels can be wrong.</summary>
   </entry>
 </feed>
