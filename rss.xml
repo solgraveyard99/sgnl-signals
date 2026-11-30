@@ -5,7 +5,24 @@
   <link href="https://solgraveyard99.github.io/sgnl-signals/"/>
   <link rel="self" href="https://solgraveyard99.github.io/sgnl-signals/rss.xml"/>
   <id>tag:solgraveyard99.github.io,2026:sgnl-signals</id>
-  <updated>2026-11-30T07:29:41.266Z</updated>
+  <updated>2026-11-30T07:34:41.261Z</updated>
+  <entry>
+    <title>🐋 Whale Flow Alert · 2 large moves</title>
+    <link href="https://t.me/sgnl_free/35741"/>
+    <id>tag:solgraveyard99.github.io,2026:msg-35741</id>
+    <updated>2026-11-30T07:33:17.116Z</updated>
+    <summary type="text">🐋 Whale Flow Alert · 2 large moves
+📊 In 6h: 18 $5M+ moves into tracked hot wallets ($314M) · 24 $5M+ moves out of tracked hot wallets ($302M).
+
+📤 8.5M USDT ($8.5M)  ←  Binance hot 0x690c  0x87b49a…
+📤 5.0M USDC ($5.0M)  ←  Coinbase 10  0x091d1c…
+
+last 7 days: $17109M into · $16148M out of tracked hot wallets
+
+Wallet labels: public address lists, unverified. Labels can be wrong.
+A move can be the exchange&apos;s own or a market maker&apos;s wallet, not customer money.
+Not financial advice.</summary>
+  </entry>
   <entry>
     <title>🐋 Whale Flow Alert · 3 large moves</title>
     <link href="https://t.me/sgnl_free/35740"/>
@@ -836,22 +853,5 @@ last 7 days: $17094M into · $16219M out of tracked hot wallets
 Wallet labels: public address lists, unverified. Labels can be wrong.
 A move can be the exchange&apos;s own or a market maker&apos;s wallet, not customer money.
 Not financial advice.</summary>
-  </entry>
-  <entry>
-    <title>📊 Activity summary · 9 active observations</title>
-    <link href="https://t.me/sgnl_free/35691"/>
-    <id>tag:solgraveyard99.github.io,2026:msg-35691</id>
-    <updated>2026-11-30T00:19:40.903Z</updated>
-    <summary type="text">📊 Activity summary · 9 active observations
-
-Top 5 by size:
-• 🐋 Whale withdrawal cluster: 11 moves, $196M off exchanges
-• 🐋 Whale deposit cluster: 7 moves, $140M to exchanges
-• 🐋 Large withdrawal: $50M USDC ← Coinbase 10
-• 🐋 Large deposit: $49M USDC → Coinbase 10
-• 🐋 Large deposit: $23M USDC → Binance hot 0xce43
-…and 4 more
-
-On-chain observation, not advice.</summary>
   </entry>
 </feed>
