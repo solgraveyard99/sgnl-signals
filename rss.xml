@@ -5,7 +5,26 @@
   <link href="https://solgraveyard99.github.io/sgnl-signals/"/>
   <link rel="self" href="https://solgraveyard99.github.io/sgnl-signals/rss.xml"/>
   <id>tag:solgraveyard99.github.io,2026:sgnl-signals</id>
-  <updated>2026-11-30T02:19:41.238Z</updated>
+  <updated>2026-11-30T02:24:41.235Z</updated>
+  <entry>
+    <title>⚡ Elevated Jito tip floor</title>
+    <link href="https://t.me/sgnl_free/35708"/>
+    <id>tag:solgraveyard99.github.io,2026:msg-35708</id>
+    <updated>2026-11-30T02:19:42.088Z</updated>
+    <summary type="text">⚡ Elevated Jito tip floor
+
+Landed-bundle tip percentiles right now:
+• 50th: 0.0000 SOL
+• 75th: 0.0001 SOL
+• 95th: 0.0015 SOL
+• 99th: 0.0564 SOL (~$6)
+
+Elevated tips indicate active MEV competition — searchers pricing block space.
+
+Statistical pattern. Not financial advice.
+
+#Solana #MEV #onchain</summary>
+  </entry>
   <entry>
     <title>⚡ Elevated Jito tip floor</title>
     <link href="https://t.me/sgnl_free/35707"/>
@@ -816,21 +835,5 @@ Rate: 19% of 30-day baseline
 ETH price: $1671
 
 Stake inflows have collapsed — could indicate rotation out of ETH, liquidity constraints, or impending regime change. Watch ETH price reaction over next 48h.</summary>
-  </entry>
-  <entry>
-    <title>🐋 Whale Flow Alert · 1 large move</title>
-    <link href="https://t.me/sgnl_free/35658"/>
-    <id>tag:solgraveyard99.github.io,2026:msg-35658</id>
-    <updated>2026-11-29T19:13:17.115Z</updated>
-    <summary type="text">🐋 Whale Flow Alert · 1 large move
-📊 In 6h: 9 $5M+ moves into tracked hot wallets ($180M) · 11 $5M+ moves out of tracked hot wallets ($161M).
-
-📤 14.0M USDC ($14.0M)  ←  Binance hot 0xce43  0x46fa49…
-
-last 7 days: $17183M into · $16185M out of tracked hot wallets
-
-Wallet labels: public address lists, unverified. Labels can be wrong.
-A move can be the exchange&apos;s own or a market maker&apos;s wallet, not customer money.
-Not financial advice.</summary>
   </entry>
 </feed>
