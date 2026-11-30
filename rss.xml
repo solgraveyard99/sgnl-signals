@@ -5,7 +5,44 @@
   <link href="https://solgraveyard99.github.io/sgnl-signals/"/>
   <link rel="self" href="https://solgraveyard99.github.io/sgnl-signals/rss.xml"/>
   <id>tag:solgraveyard99.github.io,2026:sgnl-signals</id>
-  <updated>2026-11-30T02:54:41.232Z</updated>
+  <updated>2026-11-30T02:59:41.256Z</updated>
+  <entry>
+    <title>🐋 Whale Flow Alert · 3 large moves</title>
+    <link href="https://t.me/sgnl_free/35713"/>
+    <id>tag:solgraveyard99.github.io,2026:msg-35713</id>
+    <updated>2026-11-30T02:58:17.131Z</updated>
+    <summary type="text">🐋 Whale Flow Alert · 3 large moves
+📊 In 6h: 14 $5M+ moves into tracked hot wallets ($342M) · 19 $5M+ moves out of tracked hot wallets ($327M).
+
+📤 14.7M USDC ($14.7M)  ←  OKX 233  0x26704c…
+📤 12.2M USDT ($12.2M)  ←  OKX 180  0x6ac38d…
+📤 10.0M USDC ($10.0M)  ←  Coinbase 10  0x040d6d…
+
+last 7 days: $17179M into · $16148M out of tracked hot wallets
+
+Wallet labels: public address lists, unverified. Labels can be wrong.
+A move can be the exchange&apos;s own or a market maker&apos;s wallet, not customer money.
+Not financial advice.</summary>
+  </entry>
+  <entry>
+    <title>⚡ Elevated Jito tip floor</title>
+    <link href="https://t.me/sgnl_free/35712"/>
+    <id>tag:solgraveyard99.github.io,2026:msg-35712</id>
+    <updated>2026-11-30T02:57:54.256Z</updated>
+    <summary type="text">⚡ Elevated Jito tip floor
+
+Landed-bundle tip percentiles right now:
+• 50th: 0.0000 SOL
+• 75th: 0.0000 SOL
+• 95th: 0.0011 SOL
+• 99th: 0.0104 SOL (~$1)
+
+Elevated tips indicate active MEV competition — searchers pricing block space.
+
+Statistical pattern. Not financial advice.
+
+#Solana #MEV #onchain</summary>
+  </entry>
   <entry>
     <title>🐋 Whale Flow Alert · 1 large move</title>
     <link href="https://t.me/sgnl_free/35711"/>
@@ -811,33 +848,6 @@ last 7 days: $17153M into · $16185M out of tracked hot wallets
 
 Wallet labels: public address lists, unverified. Labels can be wrong.
 A move can be the exchange&apos;s own or a market maker&apos;s wallet, not customer money.
-Not financial advice.</summary>
-  </entry>
-  <entry>
-    <title>🟠 Concern · First Digital USD (FDUSD)</title>
-    <link href="https://t.me/sgnl_free/35663"/>
-    <id>tag:solgraveyard99.github.io,2026:msg-35663</id>
-    <updated>2026-11-29T21:04:40.011Z</updated>
-    <summary type="text">🟠 Concern · First Digital USD (FDUSD)
-Price: $0.9949  (↓ 0.509% below peg)
-24h change: -0.051%
-Duration: 1285h 46min off-peg
-
-Larger deviation from peg.
-Deviations can come from thin liquidity, redemptions or venue pricing.
-
-Source: CoinGecko cross-exchange avg · Not financial advice</summary>
-  </entry>
-  <entry>
-    <title>⛽🟢 Low gas right now</title>
-    <link href="https://t.me/sgnl_free/35662"/>
-    <id>tag:solgraveyard99.github.io,2026:msg-35662</id>
-    <updated>2026-11-29T21:00:10.427Z</updated>
-    <summary type="text">⛽🟢 Low gas right now
-Fast: 0.046072449 gwei  ·  Safe: 0.041072449 gwei
-
-A cheaper time for routine transactions you already planned, for example revoking old token approvals.
-Never claim an &quot;airdrop&quot; from a link someone sends you.
 Not financial advice.</summary>
   </entry>
 </feed>
