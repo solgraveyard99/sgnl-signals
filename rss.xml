@@ -5,7 +5,27 @@
   <link href="https://solgraveyard99.github.io/sgnl-signals/"/>
   <link rel="self" href="https://solgraveyard99.github.io/sgnl-signals/rss.xml"/>
   <id>tag:solgraveyard99.github.io,2026:sgnl-signals</id>
-  <updated>2026-11-30T16:14:41.304Z</updated>
+  <updated>2026-11-30T16:19:41.303Z</updated>
+  <entry>
+    <title>🐋 Whale Flow Alert · 5 large moves</title>
+    <link href="https://t.me/sgnl_free/35831"/>
+    <id>tag:solgraveyard99.github.io,2026:msg-35831</id>
+    <updated>2026-11-30T16:18:40.644Z</updated>
+    <summary type="text">🐋 Whale Flow Alert · 5 large moves
+📊 In 6h: 60 $5M+ moves into tracked hot wallets ($969M) · 54 $5M+ moves out of tracked hot wallets ($1122M).
+
+📤 26.8M USDC ($26.8M)  ←  Coinbase 10  0x6a6cc8…
+📤 23.5M USDC ($23.5M)  ←  Coinbase 10  0x6a6cc8…
+📥 10.0M USDC ($10.0M)  →  Binance hot 0xce43  0x2f9e11…
+📥 5.1M USDC ($5.1M)  →  Coinbase Prime 1  0x52cebb…
+📤 5.0M USDC ($5.0M)  ←  Coinbase Prime 1  0x3f9c0a…
+
+last 7 days: $17117M into · $16177M out of tracked hot wallets
+
+Wallet labels: public address lists, unverified. Labels can be wrong.
+A move can be the exchange&apos;s own or a market maker&apos;s wallet, not customer money.
+Not financial advice.</summary>
+  </entry>
   <entry>
     <title>🐋 Whale Flow Alert · 1 large move</title>
     <link href="https://t.me/sgnl_free/35830"/>
@@ -830,30 +850,5 @@ Total tracked: $254.6B  (24h: $-396M)
 
 Source: DeFiLlama stablecoin supply data.
 Statistical pattern. Not financial advice.</summary>
-  </entry>
-  <entry>
-    <title>⛽ Solana Priority Fee Report — 2026-11-29</title>
-    <link href="https://t.me/sgnl_free/35781"/>
-    <id>tag:solgraveyard99.github.io,2026:msg-35781</id>
-    <updated>2026-11-30T12:00:04.375Z</updated>
-    <summary type="text">⛽ Solana Priority Fee Report — 2026-11-29
-
-Yesterday&apos;s Jupiter route fee market (288 samples × 5min):
-  Median: n/a
-  P90:    n/a
-  Max:    n/a
-
-Recommended priority fee tiers (μlamports/CU):
-  Slow (eventual): n/a
-  Medium (~5s):   n/a
-  Fast (high probability): n/a
-
-vs prior 6-day baseline: → 0% (Jupiter median)
-
-Cross-DEX yesterday medians:
-  Jupiter: n/a | Raydium: n/a | Orca: 67.1K μlamp
-
-Source: live Solana RPC + Jupiter/Raydium/Orca quotes
-Fees change in seconds. DYOR before tx.</summary>
   </entry>
 </feed>
