@@ -5,7 +5,25 @@
   <link href="https://solgraveyard99.github.io/sgnl-signals/"/>
   <link rel="self" href="https://solgraveyard99.github.io/sgnl-signals/rss.xml"/>
   <id>tag:solgraveyard99.github.io,2026:sgnl-signals</id>
-  <updated>2026-11-30T07:19:41.257Z</updated>
+  <updated>2026-11-30T07:24:41.268Z</updated>
+  <entry>
+    <title>🐋 Whale Flow Alert · 3 large moves</title>
+    <link href="https://t.me/sgnl_free/35739"/>
+    <id>tag:solgraveyard99.github.io,2026:msg-35739</id>
+    <updated>2026-11-30T07:23:17.083Z</updated>
+    <summary type="text">🐋 Whale Flow Alert · 3 large moves
+📊 In 6h: 17 $5M+ moves into tracked hot wallets ($294M) · 20 $5M+ moves out of tracked hot wallets ($270M).
+
+📤 50.0M USDC ($50.0M)  ←  Coinbase 10  0xc0a2bc…
+📥 50.0M USDC ($50.0M)  →  Coinbase 10  0x5435bc…
+📥 14.9M USDC ($14.9M)  →  Coinbase 10  0x6a6cc8…
+
+last 7 days: $17042M into · $16092M out of tracked hot wallets
+
+Wallet labels: public address lists, unverified. Labels can be wrong.
+A move can be the exchange&apos;s own or a market maker&apos;s wallet, not customer money.
+Not financial advice.</summary>
+  </entry>
   <entry>
     <title>💰 STABLECOIN YIELD · 32.0% APY</title>
     <link href="https://t.me/sgnl_free/35738"/>
@@ -833,23 +851,5 @@ last 7 days: $17141M into · $16219M out of tracked hot wallets
 Wallet labels: public address lists, unverified. Labels can be wrong.
 A move can be the exchange&apos;s own or a market maker&apos;s wallet, not customer money.
 Not financial advice.</summary>
-  </entry>
-  <entry>
-    <title>⚡ Large options flow</title>
-    <link href="https://t.me/sgnl_free/35689"/>
-    <id>tag:solgraveyard99.github.io,2026:msg-35689</id>
-    <updated>2026-11-30T00:04:48.249Z</updated>
-    <summary type="text">⚡ Large options flow
-
-ETH Put — strike $1640 — expiry 1DEC26
-Direction: SELL
-Notional: ~$647K
-Contracts: 396
-Implied vol: 64.7%
-Venue: Deribit
-
-Statistical pattern. Not financial advice.
-
-#options #ETH #derivatives</summary>
   </entry>
 </feed>
