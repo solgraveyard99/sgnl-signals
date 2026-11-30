@@ -5,7 +5,50 @@
   <link href="https://solgraveyard99.github.io/sgnl-signals/"/>
   <link rel="self" href="https://solgraveyard99.github.io/sgnl-signals/rss.xml"/>
   <id>tag:solgraveyard99.github.io,2026:sgnl-signals</id>
-  <updated>2026-11-30T14:59:41.292Z</updated>
+  <updated>2026-11-30T15:04:41.290Z</updated>
+  <entry>
+    <title>🟠 Concern · First Digital USD (FDUSD)</title>
+    <link href="https://t.me/sgnl_free/35816"/>
+    <id>tag:solgraveyard99.github.io,2026:msg-35816</id>
+    <updated>2026-11-30T15:04:40.113Z</updated>
+    <summary type="text">🟠 Concern · First Digital USD (FDUSD)
+Price: $0.9942  (↓ 0.580% below peg)
+24h change: -0.048%
+Duration: 1303h 46min off-peg
+
+Larger deviation from peg.
+Deviations can come from thin liquidity, redemptions or venue pricing.
+
+Source: CoinGecko cross-exchange avg · Not financial advice</summary>
+  </entry>
+  <entry>
+    <title>🐋 Whale Flow Alert · 1 large move</title>
+    <link href="https://t.me/sgnl_free/35815"/>
+    <id>tag:solgraveyard99.github.io,2026:msg-35815</id>
+    <updated>2026-11-30T15:03:30.821Z</updated>
+    <summary type="text">🐋 Whale Flow Alert · 1 large move
+📊 In 6h: 47 $5M+ moves into tracked hot wallets ($775M) · 39 $5M+ moves out of tracked hot wallets ($700M).
+
+📥 5.4M USDC ($5.4M)  →  Coinbase Prime 1  0x52cebb…
+
+last 7 days: $16994M into · $16110M out of tracked hot wallets
+
+Wallet labels: public address lists, unverified. Labels can be wrong.
+A move can be the exchange&apos;s own or a market maker&apos;s wallet, not customer money.
+Not financial advice.</summary>
+  </entry>
+  <entry>
+    <title>⛽🟢 Low gas right now</title>
+    <link href="https://t.me/sgnl_free/35814"/>
+    <id>tag:solgraveyard99.github.io,2026:msg-35814</id>
+    <updated>2026-11-30T14:59:53.738Z</updated>
+    <summary type="text">⛽🟢 Low gas right now
+Fast: 0.798730969 gwei  ·  Safe: 0.726119063 gwei
+
+A cheaper time for routine transactions you already planned, for example revoking old token approvals.
+Never claim an &quot;airdrop&quot; from a link someone sends you.
+Not financial advice.</summary>
+  </entry>
   <entry>
     <title>🐋 Whale Flow Alert · 1 large move</title>
     <link href="https://t.me/sgnl_free/35813"/>
@@ -791,60 +834,6 @@ Not financial advice.</summary>
 📤 6.0M USDC ($6.0M)  ←  Binance hot 0xce43  0xd6a3ce…
 
 last 7 days: $17175M into · $16023M out of tracked hot wallets
-
-Wallet labels: public address lists, unverified. Labels can be wrong.
-A move can be the exchange&apos;s own or a market maker&apos;s wallet, not customer money.
-Not financial advice.</summary>
-  </entry>
-  <entry>
-    <title>🐋 Whale Flow Alert · 4 large moves</title>
-    <link href="https://t.me/sgnl_free/35766"/>
-    <id>tag:solgraveyard99.github.io,2026:msg-35766</id>
-    <updated>2026-11-30T10:33:36.809Z</updated>
-    <summary type="text">🐋 Whale Flow Alert · 4 large moves
-📊 In 6h: 25 $5M+ moves into tracked hot wallets ($488M) · 26 $5M+ moves out of tracked hot wallets ($341M).
-
-📥 51.9M USDC ($51.9M)  →  Coinbase 10  0x6a6cc8…
-📤 50.0M USDC ($50.0M)  ←  Coinbase 10  0xc0a2bc…
-📥 7.9M USDC ($7.9M)  →  Coinbase 10  0x18e2d6…
-📥 7.5M USDC ($7.5M)  →  Coinbase 10  0x5435bc…
-
-last 7 days: $17108M into · $15973M out of tracked hot wallets
-
-Wallet labels: public address lists, unverified. Labels can be wrong.
-A move can be the exchange&apos;s own or a market maker&apos;s wallet, not customer money.
-Not financial advice.</summary>
-  </entry>
-  <entry>
-    <title>🐋 Whale Flow Alert · 4 large moves</title>
-    <link href="https://t.me/sgnl_free/35765"/>
-    <id>tag:solgraveyard99.github.io,2026:msg-35765</id>
-    <updated>2026-11-30T10:23:17.202Z</updated>
-    <summary type="text">🐋 Whale Flow Alert · 4 large moves
-📊 In 6h: 23 $5M+ moves into tracked hot wallets ($431M) · 27 $5M+ moves out of tracked hot wallets ($303M).
-
-📤 6.3M USDT ($6.3M)  ←  Binance hot 0x690c  0x6e6909…
-📥 5.3M USDT ($5.3M)  →  Binance hot 0x690c  0xea59bb…
-📥 5.0M USDT ($5.0M)  →  Binance hot 0x690c  0xecf0e8…
-📥 5.0M USDC ($5.0M)  →  Binance hot 0xce43  0x9a21cf…
-
-last 7 days: $17093M into · $15967M out of tracked hot wallets
-
-Wallet labels: public address lists, unverified. Labels can be wrong.
-A move can be the exchange&apos;s own or a market maker&apos;s wallet, not customer money.
-Not financial advice.</summary>
-  </entry>
-  <entry>
-    <title>🐋 Whale Flow Alert · 1 large move</title>
-    <link href="https://t.me/sgnl_free/35764"/>
-    <id>tag:solgraveyard99.github.io,2026:msg-35764</id>
-    <updated>2026-11-30T10:13:27.747Z</updated>
-    <summary type="text">🐋 Whale Flow Alert · 1 large move
-📊 In 6h: 20 $5M+ moves into tracked hot wallets ($415M) · 26 $5M+ moves out of tracked hot wallets ($297M).
-
-📥 50.0M USDT ($50.0M)  →  Binance hot 0x690c  0x1b20b2…
-
-last 7 days: $17043M into · $15967M out of tracked hot wallets
 
 Wallet labels: public address lists, unverified. Labels can be wrong.
 A move can be the exchange&apos;s own or a market maker&apos;s wallet, not customer money.
