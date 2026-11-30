@@ -5,7 +5,22 @@
   <link href="https://solgraveyard99.github.io/sgnl-signals/"/>
   <link rel="self" href="https://solgraveyard99.github.io/sgnl-signals/rss.xml"/>
   <id>tag:solgraveyard99.github.io,2026:sgnl-signals</id>
-  <updated>2026-11-30T05:59:41.256Z</updated>
+  <updated>2026-11-30T06:04:41.282Z</updated>
+  <entry>
+    <title>🟠 Concern · First Digital USD (FDUSD)</title>
+    <link href="https://t.me/sgnl_free/35730"/>
+    <id>tag:solgraveyard99.github.io,2026:msg-35730</id>
+    <updated>2026-11-30T06:04:39.983Z</updated>
+    <summary type="text">🟠 Concern · First Digital USD (FDUSD)
+Price: $0.9947  (↓ 0.535% below peg)
+24h change: -0.035%
+Duration: 1294h 46min off-peg
+
+Larger deviation from peg.
+Deviations can come from thin liquidity, redemptions or venue pricing.
+
+Source: CoinGecko cross-exchange avg · Not financial advice</summary>
+  </entry>
   <entry>
     <title>🗳️ Governance proposal active</title>
     <link href="https://t.me/sgnl_free/35729"/>
@@ -832,24 +847,6 @@ Direction: SELL
 Notional: ~$683K
 Contracts: 11.4
 Implied vol: 58.3%
-Venue: Deribit
-
-Statistical pattern. Not financial advice.
-
-#options #BTC #derivatives</summary>
-  </entry>
-  <entry>
-    <title>⚡ Large options flow</title>
-    <link href="https://t.me/sgnl_free/35680"/>
-    <id>tag:solgraveyard99.github.io,2026:msg-35680</id>
-    <updated>2026-11-30T00:04:44.487Z</updated>
-    <summary type="text">⚡ Large options flow
-
-BTC Put — strike $58000 — expiry 4DEC26
-Direction: BUY
-Notional: ~$5994K
-Contracts: 100
-Implied vol: 56.5%
 Venue: Deribit
 
 Statistical pattern. Not financial advice.
