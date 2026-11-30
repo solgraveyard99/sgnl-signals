@@ -5,7 +5,70 @@
   <link href="https://solgraveyard99.github.io/sgnl-signals/"/>
   <link rel="self" href="https://solgraveyard99.github.io/sgnl-signals/rss.xml"/>
   <id>tag:solgraveyard99.github.io,2026:sgnl-signals</id>
-  <updated>2026-11-30T11:59:41.291Z</updated>
+  <updated>2026-11-30T12:04:41.291Z</updated>
+  <entry>
+    <title>🐋 Whale Flow Alert · 2 large moves</title>
+    <link href="https://t.me/sgnl_free/35783"/>
+    <id>tag:solgraveyard99.github.io,2026:msg-35783</id>
+    <updated>2026-11-30T12:03:17.261Z</updated>
+    <summary type="text">🐋 Whale Flow Alert · 2 large moves
+📊 In 6h: 32 $5M+ moves into tracked hot wallets ($625M) · 38 $5M+ moves out of tracked hot wallets ($674M).
+
+📤 10.6M USDC ($10.6M)  ←  Kraken: Hot Wallet 4  0x2744df…
+📤 4485 ETH ($7.4M)  ←  Kraken: Hot Wallet 2  0xd2dd7b…
+
+last 7 days: $17225M into · $16299M out of tracked hot wallets
+
+Wallet labels: public address lists, unverified. Labels can be wrong.
+A move can be the exchange&apos;s own or a market maker&apos;s wallet, not customer money.
+Not financial advice.</summary>
+  </entry>
+  <entry>
+    <title>💵 Stablecoin Supply Check</title>
+    <link href="https://t.me/sgnl_free/35782"/>
+    <id>tag:solgraveyard99.github.io,2026:msg-35782</id>
+    <updated>2026-11-30T12:01:00.280Z</updated>
+    <summary type="text">💵 Stablecoin Supply Check
+
+Total tracked: $254.6B  (24h: $-396M)
+
+⚪ USDT: $173.46B  ($-0M)
+🔴 USDC: $69.17B  ($-386M)
+⚪ USDe: $4.92B  (+$9M)
+⚪ DAI: $3.71B  ($-4M)
+⚪ USDS: $3.11B  ($-15M)
+⚪ FDUSD: $0.28B  (+$0M)
+
+📊 Net supply Δ24h: -$396M (contraction band). Descriptive only.
+
+Source: DeFiLlama stablecoin supply data.
+Statistical pattern. Not financial advice.</summary>
+  </entry>
+  <entry>
+    <title>⛽ Solana Priority Fee Report — 2026-11-29</title>
+    <link href="https://t.me/sgnl_free/35781"/>
+    <id>tag:solgraveyard99.github.io,2026:msg-35781</id>
+    <updated>2026-11-30T12:00:04.375Z</updated>
+    <summary type="text">⛽ Solana Priority Fee Report — 2026-11-29
+
+Yesterday&apos;s Jupiter route fee market (288 samples × 5min):
+  Median: n/a
+  P90:    n/a
+  Max:    n/a
+
+Recommended priority fee tiers (μlamports/CU):
+  Slow (eventual): n/a
+  Medium (~5s):   n/a
+  Fast (high probability): n/a
+
+vs prior 6-day baseline: → 0% (Jupiter median)
+
+Cross-DEX yesterday medians:
+  Jupiter: n/a | Raydium: n/a | Orca: 67.1K μlamp
+
+Source: live Solana RPC + Jupiter/Raydium/Orca quotes
+Fees change in seconds. DYOR before tx.</summary>
+  </entry>
   <entry>
     <title>🐋 Whale Flow Alert · 1 large move</title>
     <link href="https://t.me/sgnl_free/35780"/>
@@ -792,57 +855,5 @@ last 7 days: $17119M into · $16098M out of tracked hot wallets
 Wallet labels: public address lists, unverified. Labels can be wrong.
 A move can be the exchange&apos;s own or a market maker&apos;s wallet, not customer money.
 Not financial advice.</summary>
-  </entry>
-  <entry>
-    <title>🐋 Whale Flow Alert · 1 large move</title>
-    <link href="https://t.me/sgnl_free/35733"/>
-    <id>tag:solgraveyard99.github.io,2026:msg-35733</id>
-    <updated>2026-11-30T06:23:20.730Z</updated>
-    <summary type="text">🐋 Whale Flow Alert · 1 large move
-📊 In 6h: 15 $5M+ moves into tracked hot wallets ($291M) · 18 $5M+ moves out of tracked hot wallets ($247M).
-
-📥 8.0M USDT ($8.0M)  →  Binance hot 0x690c  0xd29837…
-
-last 7 days: $17111M into · $16098M out of tracked hot wallets
-
-Wallet labels: public address lists, unverified. Labels can be wrong.
-A move can be the exchange&apos;s own or a market maker&apos;s wallet, not customer money.
-Not financial advice.</summary>
-  </entry>
-  <entry>
-    <title>⚡ Elevated Jito tip floor</title>
-    <link href="https://t.me/sgnl_free/35732"/>
-    <id>tag:solgraveyard99.github.io,2026:msg-35732</id>
-    <updated>2026-11-30T06:15:42.067Z</updated>
-    <summary type="text">⚡ Elevated Jito tip floor
-
-Landed-bundle tip percentiles right now:
-• 50th: 0.0000 SOL
-• 75th: 0.0001 SOL
-• 95th: 0.0288 SOL
-• 99th: 0.0346 SOL (~$3)
-
-Elevated tips indicate active MEV competition — searchers pricing block space.
-
-Statistical pattern. Not financial advice.
-
-#Solana #MEV #onchain</summary>
-  </entry>
-  <entry>
-    <title>🔁 Exchange wallet flow · 1,504,840 USDT (~$1.5M) · 06:01 UTC</title>
-    <link href="https://t.me/sgnl_free/35731"/>
-    <id>tag:solgraveyard99.github.io,2026:msg-35731</id>
-    <updated>2026-11-30T06:06:34.780Z</updated>
-    <summary type="text">🔁 Exchange wallet flow · 1,504,840 USDT (~$1.5M) · 06:01 UTC
-From: 0xf584…d621 · wallet labelled &quot;Market maker&quot; [label: public address list, unverified]
-To: 0xed89…60e7
-Tx: https://etherscan.io/tx/0x2bd6e847c6c5599dbd8512d814e630afb1e3a442e0370e2de5f61c11a7dad72c
-Transfers of this wallet seen by this feed in the last 7 days (incl. this one): 2197.
-Exchange and market-maker wallets move funds often for operational reasons; a transfer alone does not show trading.
-
-📲 t.me/sgnl_free
-💬 discord.gg/zYJ9gKRych
-
-On-chain observation, not advice. No real-money trading. No paid mentions. Labels can be wrong.</summary>
   </entry>
 </feed>
