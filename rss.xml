@@ -5,7 +5,38 @@
   <link href="https://solgraveyard99.github.io/sgnl-signals/"/>
   <link rel="self" href="https://solgraveyard99.github.io/sgnl-signals/rss.xml"/>
   <id>tag:solgraveyard99.github.io,2026:sgnl-signals</id>
-  <updated>2026-12-01T04:59:41.332Z</updated>
+  <updated>2026-12-01T05:04:41.335Z</updated>
+  <entry>
+    <title>🟠 Concern · First Digital USD (FDUSD)</title>
+    <link href="https://t.me/sgnl_free/35952"/>
+    <id>tag:solgraveyard99.github.io,2026:msg-35952</id>
+    <updated>2026-12-01T05:04:40.137Z</updated>
+    <summary type="text">🟠 Concern · First Digital USD (FDUSD)
+Price: $0.9944  (↓ 0.559% below peg)
+24h change: -0.017%
+Duration: 1317h 46min off-peg
+
+Larger deviation from peg.
+Deviations can come from thin liquidity, redemptions or venue pricing.
+
+Source: CoinGecko cross-exchange avg · Not financial advice</summary>
+  </entry>
+  <entry>
+    <title>🐋 Whale Flow Alert · 1 large move</title>
+    <link href="https://t.me/sgnl_free/35951"/>
+    <id>tag:solgraveyard99.github.io,2026:msg-35951</id>
+    <updated>2026-12-01T05:03:29.179Z</updated>
+    <summary type="text">🐋 Whale Flow Alert · 1 large move
+📊 In 6h: 32 $5M+ moves into tracked hot wallets ($445M) · 39 $5M+ moves out of tracked hot wallets ($641M).
+
+📤 15.0M USDC ($15.0M)  ←  Coinbase Prime 1  0x755bc7…
+
+last 7 days: $16531M into · $15626M out of tracked hot wallets
+
+Wallet labels: public address lists, unverified. Labels can be wrong.
+A move can be the exchange&apos;s own or a market maker&apos;s wallet, not customer money.
+Not financial advice.</summary>
+  </entry>
   <entry>
     <title>🐋 Whale Flow Alert · 1 large move</title>
     <link href="https://t.me/sgnl_free/35950"/>
@@ -819,41 +850,5 @@ Quoted APY is 8.7 points above a 7% lending benchmark.
 Pool details: https://defillama.com/yields/pool/ae3397ed-1f0f-4aa4-ab62-44413ea8cd9e
 
 Not financial advice.</summary>
-  </entry>
-  <entry>
-    <title>⚡ Large options flow</title>
-    <link href="https://t.me/sgnl_free/35902"/>
-    <id>tag:solgraveyard99.github.io,2026:msg-35902</id>
-    <updated>2026-12-01T00:14:51.288Z</updated>
-    <summary type="text">⚡ Large options flow
-
-BTC Put — strike $56000 — expiry 25DEC26
-Direction: BUY
-Notional: ~$713K
-Contracts: 12
-Implied vol: 52.3%
-Venue: Deribit
-
-Statistical pattern. Not financial advice.
-
-#options #BTC #derivatives</summary>
-  </entry>
-  <entry>
-    <title>⚡ Large options flow</title>
-    <link href="https://t.me/sgnl_free/35901"/>
-    <id>tag:solgraveyard99.github.io,2026:msg-35901</id>
-    <updated>2026-12-01T00:14:35.630Z</updated>
-    <summary type="text">⚡ Large options flow
-
-BTC Put — strike $50000 — expiry 25DEC26
-Direction: SELL
-Notional: ~$713K
-Contracts: 12
-Implied vol: 62.5%
-Venue: Deribit
-
-Statistical pattern. Not financial advice.
-
-#options #BTC #derivatives</summary>
   </entry>
 </feed>
