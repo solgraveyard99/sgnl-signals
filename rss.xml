@@ -5,7 +5,54 @@
   <link href="https://solgraveyard99.github.io/sgnl-signals/"/>
   <link rel="self" href="https://solgraveyard99.github.io/sgnl-signals/rss.xml"/>
   <id>tag:solgraveyard99.github.io,2026:sgnl-signals</id>
-  <updated>2026-12-01T11:59:41.358Z</updated>
+  <updated>2026-12-01T12:04:41.360Z</updated>
+  <entry>
+    <title>💵 Stablecoin Supply Check</title>
+    <link href="https://t.me/sgnl_free/36030"/>
+    <id>tag:solgraveyard99.github.io,2026:msg-36030</id>
+    <updated>2026-12-01T12:00:59.959Z</updated>
+    <summary type="text">💵 Stablecoin Supply Check
+
+Total tracked: $254.3B  (24h: $-568M)
+
+🔴 USDT: $173.12B  ($-352M)
+🔴 USDC: $69.19B  ($-176M)
+⚪ USDe: $4.86B  ($-54M)
+⚪ DAI: $3.72B  (+$5M)
+⚪ USDS: $3.12B  (+$9M)
+⚪ FDUSD: $0.28B  ($-0M)
+
+📊 Net supply Δ24h: -$568M (contraction band). Descriptive only.
+
+Source: DeFiLlama stablecoin supply data.
+Statistical pattern. Not financial advice.</summary>
+  </entry>
+  <entry>
+    <title>⛽ Solana Priority Fee Report — 2026-11-30</title>
+    <link href="https://t.me/sgnl_free/36029"/>
+    <id>tag:solgraveyard99.github.io,2026:msg-36029</id>
+    <updated>2026-12-01T12:00:03.975Z</updated>
+    <summary type="text">⛽ Solana Priority Fee Report — 2026-11-30
+
+Yesterday&apos;s Jupiter route fee market (288 samples × 5min):
+  Median: n/a
+  P90:    n/a
+  Max:    51.7K μlamp
+
+Recommended priority fee tiers (μlamports/CU):
+  Slow (eventual): n/a
+  Medium (~5s):   n/a
+  Fast (high probability): n/a
+
+vs prior 6-day baseline: → 0% (Jupiter median)
+⚠ SPIKE: yesterday p90 exceeded baseline p99 — elevated competition window
+
+Cross-DEX yesterday medians:
+  Jupiter: n/a | Raydium: n/a | Orca: 82.1K μlamp
+
+Source: live Solana RPC + Jupiter/Raydium/Orca quotes
+Fees change in seconds. DYOR before tx.</summary>
+  </entry>
   <entry>
     <title>🐋 Whale Flow Alert · 1 large move</title>
     <link href="https://t.me/sgnl_free/36028"/>
@@ -822,39 +869,5 @@ last 7 days: $16503M into · $15389M out of tracked hot wallets
 Wallet labels: public address lists, unverified. Labels can be wrong.
 A move can be the exchange&apos;s own or a market maker&apos;s wallet, not customer money.
 Not financial advice.</summary>
-  </entry>
-  <entry>
-    <title>⚡ Elevated Jito tip floor</title>
-    <link href="https://t.me/sgnl_free/35980"/>
-    <id>tag:solgraveyard99.github.io,2026:msg-35980</id>
-    <updated>2026-12-01T07:09:51.017Z</updated>
-    <summary type="text">⚡ Elevated Jito tip floor
-
-Landed-bundle tip percentiles right now:
-• 50th: 0.0000 SOL
-• 75th: 0.0000 SOL
-• 95th: 0.0000 SOL
-• 99th: 0.0132 SOL (~$1)
-
-Elevated tips indicate active MEV competition — searchers pricing block space.
-
-Statistical pattern. Not financial advice.
-
-#Solana #MEV #onchain</summary>
-  </entry>
-  <entry>
-    <title>🟠 Concern · First Digital USD (FDUSD)</title>
-    <link href="https://t.me/sgnl_free/35979"/>
-    <id>tag:solgraveyard99.github.io,2026:msg-35979</id>
-    <updated>2026-12-01T07:04:53.422Z</updated>
-    <summary type="text">🟠 Concern · First Digital USD (FDUSD)
-Price: $0.9944  (↓ 0.564% below peg)
-24h change: -0.011%
-Duration: 1319h 46min off-peg
-
-Larger deviation from peg.
-Deviations can come from thin liquidity, redemptions or venue pricing.
-
-Source: CoinGecko cross-exchange avg · Not financial advice</summary>
   </entry>
 </feed>
