@@ -5,7 +5,46 @@
   <link href="https://solgraveyard99.github.io/sgnl-signals/"/>
   <link rel="self" href="https://solgraveyard99.github.io/sgnl-signals/rss.xml"/>
   <id>tag:solgraveyard99.github.io,2026:sgnl-signals</id>
-  <updated>2026-12-01T16:54:41.375Z</updated>
+  <updated>2026-12-01T16:59:41.390Z</updated>
+  <entry>
+    <title>🐋 Whale Flow Alert · 4 large moves</title>
+    <link href="https://t.me/sgnl_free/36084"/>
+    <id>tag:solgraveyard99.github.io,2026:msg-36084</id>
+    <updated>2026-12-01T16:58:17.735Z</updated>
+    <summary type="text">🐋 Whale Flow Alert · 4 large moves
+📊 In 6h: 62 $5M+ moves into tracked hot wallets ($1168M) · 59 $5M+ moves out of tracked hot wallets ($1034M).
+
+📤 30.0M USDC ($30.0M)  ←  Coinbase 10  0x2d4d2a…
+📤 26.8M USDC ($26.8M)  ←  Coinbase 10  0x5435bc…
+📤 12.0M USDC ($12.0M)  ←  Coinbase 10  0x5435bc…
+📤 10.0M USDC ($10.0M)  ←  Coinbase Prime 1  0x7cc392…
+
+last 7 days: $16626M into · $15584M out of tracked hot wallets
+
+Wallet labels: public address lists, unverified. Labels can be wrong.
+A move can be the exchange&apos;s own or a market maker&apos;s wallet, not customer money.
+Not financial advice.</summary>
+  </entry>
+  <entry>
+    <title>🌉 BRIDGE FLOW · Base</title>
+    <link href="https://t.me/sgnl_free/36083"/>
+    <id>tag:solgraveyard99.github.io,2026:msg-36083</id>
+    <updated>2026-12-01T16:54:58.644Z</updated>
+    <summary type="text">🌉 BRIDGE FLOW · Base
+Net 1h: -$169M (ETH ← Base)
+Bridge TVL: 1000K ETH · $1.69B
+
+24h cross-L2 breakdown:
+  🔵 Arbitrum: +$676K
+  🟣 Polygon: -$4K
+  🟦 Base: -$148.6M
+
+Net bridge balance change: -$169M over 1h. Balance changes include user deposits, withdrawals and bridge operations.
+On-chain observation, not advice.
+
+📲 t.me/sgnl_free
+💬 discord.gg/zYJ9gKRych</summary>
+  </entry>
   <entry>
     <title>🐋 Whale Flow Alert · 3 large moves</title>
     <link href="https://t.me/sgnl_free/36082"/>
@@ -816,38 +855,5 @@ last 7 days: $16349M into · $15559M out of tracked hot wallets
 Wallet labels: public address lists, unverified. Labels can be wrong.
 A move can be the exchange&apos;s own or a market maker&apos;s wallet, not customer money.
 Not financial advice.</summary>
-  </entry>
-  <entry>
-    <title>🐋 Whale Flow Alert · 1 large move</title>
-    <link href="https://t.me/sgnl_free/36034"/>
-    <id>tag:solgraveyard99.github.io,2026:msg-36034</id>
-    <updated>2026-12-01T12:33:17.271Z</updated>
-    <summary type="text">🐋 Whale Flow Alert · 1 large move
-📊 In 6h: 58 $5M+ moves into tracked hot wallets ($765M) · 43 $5M+ moves out of tracked hot wallets ($603M).
-
-📥 6.8M USDC ($6.8M)  →  Binance hot 0xce43  0xa64fd6…
-
-last 7 days: $16343M into · $15559M out of tracked hot wallets
-
-Wallet labels: public address lists, unverified. Labels can be wrong.
-A move can be the exchange&apos;s own or a market maker&apos;s wallet, not customer money.
-Not financial advice.</summary>
-  </entry>
-  <entry>
-    <title>📊 Activity summary · 9 active observations</title>
-    <link href="https://t.me/sgnl_free/36033"/>
-    <id>tag:solgraveyard99.github.io,2026:msg-36033</id>
-    <updated>2026-12-01T12:19:53.387Z</updated>
-    <summary type="text">📊 Activity summary · 9 active observations
-
-Top 5 by size:
-• 🐋 Whale deposit cluster: 60 moves, $783M to exchanges
-• 🐋 Whale withdrawal cluster: 45 moves, $635M off exchanges
-• 🐋 Large deposit: $80M USDC → Binance hot 0xce43
-• 🐋 Large withdrawal: $31M USDC ← Kraken: Hot Wallet 4
-• 🐋 Large withdrawal: $30M USDC ← Binance hot 0xce43
-…and 4 more
-
-On-chain observation, not advice.</summary>
   </entry>
 </feed>
