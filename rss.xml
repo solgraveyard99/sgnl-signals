@@ -5,7 +5,40 @@
   <link href="https://solgraveyard99.github.io/sgnl-signals/"/>
   <link rel="self" href="https://solgraveyard99.github.io/sgnl-signals/rss.xml"/>
   <id>tag:solgraveyard99.github.io,2026:sgnl-signals</id>
-  <updated>2026-12-01T05:54:41.339Z</updated>
+  <updated>2026-12-01T05:59:41.341Z</updated>
+  <entry>
+    <title>🐋 Whale Flow Alert · 1 large move</title>
+    <link href="https://t.me/sgnl_free/35963"/>
+    <id>tag:solgraveyard99.github.io,2026:msg-35963</id>
+    <updated>2026-12-01T05:58:17.224Z</updated>
+    <summary type="text">🐋 Whale Flow Alert · 1 large move
+📊 In 6h: 35 $5M+ moves into tracked hot wallets ($482M) · 36 $5M+ moves out of tracked hot wallets ($573M).
+
+📥 10.0M USDC ($10.0M)  →  Binance hot 0xce43  0x2f9e11…
+
+last 7 days: $16525M into · $15547M out of tracked hot wallets
+
+Wallet labels: public address lists, unverified. Labels can be wrong.
+A move can be the exchange&apos;s own or a market maker&apos;s wallet, not customer money.
+Not financial advice.</summary>
+  </entry>
+  <entry>
+    <title>🔁 Exchange wallet flow · 648.79 ETH (~$1.1M) · 05:51 UTC</title>
+    <link href="https://t.me/sgnl_free/35962"/>
+    <id>tag:solgraveyard99.github.io,2026:msg-35962</id>
+    <updated>2026-12-01T05:56:35.911Z</updated>
+    <summary type="text">🔁 Exchange wallet flow · 648.79 ETH (~$1.1M) · 05:51 UTC
+From: 0xf584…d621 · wallet labelled &quot;Market maker&quot; [label: public address list, unverified]
+To: 0xed89…60e7
+Tx: https://etherscan.io/tx/0xf18521ed35906d5c58aa7dfe77f42bf57c52be69175416f14eb7d5666bc0a46f
+Transfers of this wallet seen by this feed in the last 7 days (incl. this one): 2240.
+Exchange and market-maker wallets move funds often for operational reasons; a transfer alone does not show trading.
+
+📲 t.me/sgnl_free
+💬 discord.gg/zYJ9gKRych
+
+On-chain observation, not advice. No real-money trading. No paid mentions. Labels can be wrong.</summary>
+  </entry>
   <entry>
     <title>🐋 Whale Flow Alert · 1 large move</title>
     <link href="https://t.me/sgnl_free/35961"/>
@@ -808,40 +841,5 @@ last 7 days: $16480M into · $15453M out of tracked hot wallets
 Wallet labels: public address lists, unverified. Labels can be wrong.
 A move can be the exchange&apos;s own or a market maker&apos;s wallet, not customer money.
 Not financial advice.</summary>
-  </entry>
-  <entry>
-    <title>🐋 Whale Flow Alert · 2 large moves</title>
-    <link href="https://t.me/sgnl_free/35913"/>
-    <id>tag:solgraveyard99.github.io,2026:msg-35913</id>
-    <updated>2026-12-01T00:53:22.381Z</updated>
-    <summary type="text">🐋 Whale Flow Alert · 2 large moves
-📊 In 6h: 42 $5M+ moves into tracked hot wallets ($697M) · 40 $5M+ moves out of tracked hot wallets ($616M).
-
-📤 10.0M USDC ($10.0M)  ←  Coinbase Prime 1  0x47b869…
-📥 10.0M USDC ($10.0M)  →  Kraken: Hot Wallet 4  0x000000…
-
-last 7 days: $16470M into · $15443M out of tracked hot wallets
-
-Wallet labels: public address lists, unverified. Labels can be wrong.
-A move can be the exchange&apos;s own or a market maker&apos;s wallet, not customer money.
-Not financial advice.</summary>
-  </entry>
-  <entry>
-    <title>⚡ Large options flow</title>
-    <link href="https://t.me/sgnl_free/35912"/>
-    <id>tag:solgraveyard99.github.io,2026:msg-35912</id>
-    <updated>2026-12-01T00:49:35.670Z</updated>
-    <summary type="text">⚡ Large options flow
-
-ETH Call — strike $1680 — expiry 4DEC26
-Direction: SELL
-Notional: ~$616K
-Contracts: 372
-Implied vol: 58.6%
-Venue: Deribit
-
-Statistical pattern. Not financial advice.
-
-#options #ETH #derivatives</summary>
   </entry>
 </feed>
