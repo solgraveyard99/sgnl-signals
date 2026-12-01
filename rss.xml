@@ -5,7 +5,23 @@
   <link href="https://solgraveyard99.github.io/sgnl-signals/"/>
   <link rel="self" href="https://solgraveyard99.github.io/sgnl-signals/rss.xml"/>
   <id>tag:solgraveyard99.github.io,2026:sgnl-signals</id>
-  <updated>2026-12-01T14:14:41.364Z</updated>
+  <updated>2026-12-01T14:19:41.377Z</updated>
+  <entry>
+    <title>🐋 Whale Flow Alert · 1 large move</title>
+    <link href="https://t.me/sgnl_free/36052"/>
+    <id>tag:solgraveyard99.github.io,2026:msg-36052</id>
+    <updated>2026-12-01T14:18:17.321Z</updated>
+    <summary type="text">🐋 Whale Flow Alert · 1 large move
+📊 In 6h: 55 $5M+ moves into tracked hot wallets ($787M) · 42 $5M+ moves out of tracked hot wallets ($631M).
+
+📤 14.0M USDC ($14.0M)  ←  Coinbase Prime 1  0x964978…
+
+last 7 days: $16515M into · $15639M out of tracked hot wallets
+
+Wallet labels: public address lists, unverified. Labels can be wrong.
+A move can be the exchange&apos;s own or a market maker&apos;s wallet, not customer money.
+Not financial advice.</summary>
+  </entry>
   <entry>
     <title>🐋 Whale Flow Alert · 1 large move</title>
     <link href="https://t.me/sgnl_free/36051"/>
@@ -857,17 +873,5 @@ Alerts fired (24h):
 All observations timestamped. Methodology public.
 
 #onchain #dailydigest</summary>
-  </entry>
-  <entry>
-    <title>⛽🟢 Low gas right now</title>
-    <link href="https://t.me/sgnl_free/36002"/>
-    <id>tag:solgraveyard99.github.io,2026:msg-36002</id>
-    <updated>2026-12-01T08:59:40.467Z</updated>
-    <summary type="text">⛽🟢 Low gas right now
-Fast: 0.062816707 gwei  ·  Safe: 0.057071435 gwei
-
-A cheaper time for routine transactions you already planned, for example revoking old token approvals.
-Never claim an &quot;airdrop&quot; from a link someone sends you.
-Not financial advice.</summary>
   </entry>
 </feed>
