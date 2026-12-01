@@ -5,7 +5,23 @@
   <link href="https://solgraveyard99.github.io/sgnl-signals/"/>
   <link rel="self" href="https://solgraveyard99.github.io/sgnl-signals/rss.xml"/>
   <id>tag:solgraveyard99.github.io,2026:sgnl-signals</id>
-  <updated>2026-12-01T13:14:41.366Z</updated>
+  <updated>2026-12-01T13:19:41.371Z</updated>
+  <entry>
+    <title>🐋 Whale Flow Alert · 1 large move</title>
+    <link href="https://t.me/sgnl_free/36041"/>
+    <id>tag:solgraveyard99.github.io,2026:msg-36041</id>
+    <updated>2026-12-01T13:18:28.032Z</updated>
+    <summary type="text">🐋 Whale Flow Alert · 1 large move
+📊 In 6h: 54 $5M+ moves into tracked hot wallets ($741M) · 47 $5M+ moves out of tracked hot wallets ($670M).
+
+📤 5.2M USDC ($5.2M)  ←  Coinbase 10  0x5435bc…
+
+last 7 days: $16440M into · $15638M out of tracked hot wallets
+
+Wallet labels: public address lists, unverified. Labels can be wrong.
+A move can be the exchange&apos;s own or a market maker&apos;s wallet, not customer money.
+Not financial advice.</summary>
+  </entry>
   <entry>
     <title>🐋 Whale Flow Alert · 2 large moves</title>
     <link href="https://t.me/sgnl_free/36040"/>
@@ -860,20 +876,5 @@ last 7 days: $16437M into · $15444M out of tracked hot wallets
 Wallet labels: public address lists, unverified. Labels can be wrong.
 A move can be the exchange&apos;s own or a market maker&apos;s wallet, not customer money.
 Not financial advice.</summary>
-  </entry>
-  <entry>
-    <title>🟠 Concern · First Digital USD (FDUSD)</title>
-    <link href="https://t.me/sgnl_free/35991"/>
-    <id>tag:solgraveyard99.github.io,2026:msg-35991</id>
-    <updated>2026-12-01T08:04:53.397Z</updated>
-    <summary type="text">🟠 Concern · First Digital USD (FDUSD)
-Price: $0.9945  (↓ 0.553% below peg)
-24h change: -0.006%
-Duration: 1320h 46min off-peg
-
-Larger deviation from peg.
-Deviations can come from thin liquidity, redemptions or venue pricing.
-
-Source: CoinGecko cross-exchange avg · Not financial advice</summary>
   </entry>
 </feed>
