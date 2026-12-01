@@ -5,7 +5,22 @@
   <link href="https://solgraveyard99.github.io/sgnl-signals/"/>
   <link rel="self" href="https://solgraveyard99.github.io/sgnl-signals/rss.xml"/>
   <id>tag:solgraveyard99.github.io,2026:sgnl-signals</id>
-  <updated>2026-12-01T23:14:41.401Z</updated>
+  <updated>2026-12-01T23:19:41.399Z</updated>
+  <entry>
+    <title>🟠 Concern · First Digital USD (FDUSD)</title>
+    <link href="https://t.me/sgnl_free/36133"/>
+    <id>tag:solgraveyard99.github.io,2026:msg-36133</id>
+    <updated>2026-12-01T23:19:40.263Z</updated>
+    <summary type="text">🟠 Concern · First Digital USD (FDUSD)
+Price: $0.9949  (↓ 0.514% below peg)
+24h change: +0.064%
+Duration: 1336h 1min off-peg
+
+Larger deviation from peg.
+Deviations can come from thin liquidity, redemptions or venue pricing.
+
+Source: CoinGecko cross-exchange avg · Not financial advice</summary>
+  </entry>
   <entry>
     <title>🐋 Whale Flow Alert · 3 large moves</title>
     <link href="https://t.me/sgnl_free/36132"/>
@@ -821,25 +836,5 @@ last 7 days: $16626M into · $15584M out of tracked hot wallets
 Wallet labels: public address lists, unverified. Labels can be wrong.
 A move can be the exchange&apos;s own or a market maker&apos;s wallet, not customer money.
 Not financial advice.</summary>
-  </entry>
-  <entry>
-    <title>🌉 BRIDGE FLOW · Base</title>
-    <link href="https://t.me/sgnl_free/36083"/>
-    <id>tag:solgraveyard99.github.io,2026:msg-36083</id>
-    <updated>2026-12-01T16:54:58.644Z</updated>
-    <summary type="text">🌉 BRIDGE FLOW · Base
-Net 1h: -$169M (ETH ← Base)
-Bridge TVL: 1000K ETH · $1.69B
-
-24h cross-L2 breakdown:
-  🔵 Arbitrum: +$676K
-  🟣 Polygon: -$4K
-  🟦 Base: -$148.6M
-
-Net bridge balance change: -$169M over 1h. Balance changes include user deposits, withdrawals and bridge operations.
-On-chain observation, not advice.
-
-📲 t.me/sgnl_free
-💬 discord.gg/zYJ9gKRych</summary>
   </entry>
 </feed>
