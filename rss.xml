@@ -5,7 +5,25 @@
   <link href="https://solgraveyard99.github.io/sgnl-signals/"/>
   <link rel="self" href="https://solgraveyard99.github.io/sgnl-signals/rss.xml"/>
   <id>tag:solgraveyard99.github.io,2026:sgnl-signals</id>
-  <updated>2026-12-01T14:19:41.377Z</updated>
+  <updated>2026-12-01T14:24:41.375Z</updated>
+  <entry>
+    <title>🐋 Whale Flow Alert · 3 large moves</title>
+    <link href="https://t.me/sgnl_free/36053"/>
+    <id>tag:solgraveyard99.github.io,2026:msg-36053</id>
+    <updated>2026-12-01T14:23:17.298Z</updated>
+    <summary type="text">🐋 Whale Flow Alert · 3 large moves
+📊 In 6h: 57 $5M+ moves into tracked hot wallets ($787M) · 40 $5M+ moves out of tracked hot wallets ($621M).
+
+📥 11.1M USDC ($11.1M)  →  Coinbase Prime 1  0x52cebb…
+📥 10.0M USDT ($10.0M)  →  Coinbase Prime 1  0x0a3c50…
+📥 7.0M USDT ($7.0M)  →  Binance hot 0x690c  0xecf0e8…
+
+last 7 days: $16510M into · $15653M out of tracked hot wallets
+
+Wallet labels: public address lists, unverified. Labels can be wrong.
+A move can be the exchange&apos;s own or a market maker&apos;s wallet, not customer money.
+Not financial advice.</summary>
+  </entry>
   <entry>
     <title>🐋 Whale Flow Alert · 1 large move</title>
     <link href="https://t.me/sgnl_free/36052"/>
@@ -848,30 +866,5 @@ last 7 days: $16507M into · $15462M out of tracked hot wallets
 Wallet labels: public address lists, unverified. Labels can be wrong.
 A move can be the exchange&apos;s own or a market maker&apos;s wallet, not customer money.
 Not financial advice.</summary>
-  </entry>
-  <entry>
-    <title>📊 Daily on-chain digest — 2026-11-30</title>
-    <link href="https://t.me/sgnl_free/36003"/>
-    <id>tag:solgraveyard99.github.io,2026:msg-36003</id>
-    <updated>2026-12-01T09:00:03.166Z</updated>
-    <summary type="text">📊 Daily on-chain digest — 2026-11-30
-
-Top 5 whale-cluster events:
-• $1188M ← CEX | 60 wallets | 17:46Z
-• $1188M ← CEX | 60 wallets | 17:35Z
-• $1169M → CEX | 73 wallets | 19:13Z
-• $1169M → CEX | 73 wallets | 19:18Z
-• $1152M ← CEX | 58 wallets | 17:29Z
-
-Alerts fired (24h):
-• Whale-cluster→CEX: 183
-• Whale-cluster←CEX: 183
-• Whale-large←CEX: 98
-• Whale-large→CEX: 81
-• Rug wallet: 1
-
-All observations timestamped. Methodology public.
-
-#onchain #dailydigest</summary>
   </entry>
 </feed>
