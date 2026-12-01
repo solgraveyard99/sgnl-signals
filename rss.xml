@@ -5,7 +5,26 @@
   <link href="https://solgraveyard99.github.io/sgnl-signals/"/>
   <link rel="self" href="https://solgraveyard99.github.io/sgnl-signals/rss.xml"/>
   <id>tag:solgraveyard99.github.io,2026:sgnl-signals</id>
-  <updated>2026-12-01T16:39:41.377Z</updated>
+  <updated>2026-12-01T16:44:41.392Z</updated>
+  <entry>
+    <title>🐋 Whale Flow Alert · 4 large moves</title>
+    <link href="https://t.me/sgnl_free/36080"/>
+    <id>tag:solgraveyard99.github.io,2026:msg-36080</id>
+    <updated>2026-12-01T16:43:20.580Z</updated>
+    <summary type="text">🐋 Whale Flow Alert · 4 large moves
+📊 In 6h: 57 $5M+ moves into tracked hot wallets ($1089M) · 55 $5M+ moves out of tracked hot wallets ($925M).
+
+📥 26.2M USDC ($26.2M)  →  Binance hot 0xce43  0xc7faf7…
+📤 25.0M USDC ($25.0M)  ←  Coinbase Prime 1  0xc7faf7…
+📥 10.0M USDC ($10.0M)  →  Kraken: Hot Wallet 4  0x8ef03e…
+📥 10.0M USDC ($10.0M)  →  Binance hot 0xce43  0x2f9e11…
+
+last 7 days: $16501M into · $15538M out of tracked hot wallets
+
+Wallet labels: public address lists, unverified. Labels can be wrong.
+A move can be the exchange&apos;s own or a market maker&apos;s wallet, not customer money.
+Not financial advice.</summary>
+  </entry>
   <entry>
     <title>🐋 Whale Flow Alert · 2 large moves</title>
     <link href="https://t.me/sgnl_free/36079"/>
@@ -829,26 +848,5 @@ last 7 days: $16393M into · $15534M out of tracked hot wallets
 Wallet labels: public address lists, unverified. Labels can be wrong.
 A move can be the exchange&apos;s own or a market maker&apos;s wallet, not customer money.
 Not financial advice.</summary>
-  </entry>
-  <entry>
-    <title>💵 Stablecoin Supply Check</title>
-    <link href="https://t.me/sgnl_free/36030"/>
-    <id>tag:solgraveyard99.github.io,2026:msg-36030</id>
-    <updated>2026-12-01T12:00:59.959Z</updated>
-    <summary type="text">💵 Stablecoin Supply Check
-
-Total tracked: $254.3B  (24h: $-568M)
-
-🔴 USDT: $173.12B  ($-352M)
-🔴 USDC: $69.19B  ($-176M)
-⚪ USDe: $4.86B  ($-54M)
-⚪ DAI: $3.72B  (+$5M)
-⚪ USDS: $3.12B  (+$9M)
-⚪ FDUSD: $0.28B  ($-0M)
-
-📊 Net supply Δ24h: -$568M (contraction band). Descriptive only.
-
-Source: DeFiLlama stablecoin supply data.
-Statistical pattern. Not financial advice.</summary>
   </entry>
 </feed>
