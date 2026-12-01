@@ -5,7 +5,44 @@
   <link href="https://solgraveyard99.github.io/sgnl-signals/"/>
   <link rel="self" href="https://solgraveyard99.github.io/sgnl-signals/rss.xml"/>
   <id>tag:solgraveyard99.github.io,2026:sgnl-signals</id>
-  <updated>2026-12-01T08:14:41.349Z</updated>
+  <updated>2026-12-01T08:19:41.345Z</updated>
+  <entry>
+    <title>🐋 Whale Flow Alert · 3 large moves</title>
+    <link href="https://t.me/sgnl_free/35995"/>
+    <id>tag:solgraveyard99.github.io,2026:msg-35995</id>
+    <updated>2026-12-01T08:18:19.238Z</updated>
+    <summary type="text">🐋 Whale Flow Alert · 3 large moves
+📊 In 6h: 42 $5M+ moves into tracked hot wallets ($516M) · 42 $5M+ moves out of tracked hot wallets ($562M).
+
+📥 10.1M USDT ($10.1M)  →  Coinbase 10  0xc7d6f0…
+📥 10.0M USDC ($10.0M)  →  Binance hot 0xce43  0x2f9e11…
+📥 6.9M USDC ($6.9M)  →  Coinbase 10  0xde6c08…
+
+last 7 days: $16437M into · $15450M out of tracked hot wallets
+
+Wallet labels: public address lists, unverified. Labels can be wrong.
+A move can be the exchange&apos;s own or a market maker&apos;s wallet, not customer money.
+Not financial advice.</summary>
+  </entry>
+  <entry>
+    <title>💰 STABLECOIN YIELD · 18.3% APY</title>
+    <link href="https://t.me/sgnl_free/35994"/>
+    <id>tag:solgraveyard99.github.io,2026:msg-35994</id>
+    <updated>2026-12-01T08:14:42.209Z</updated>
+    <summary type="text">💰 STABLECOIN YIELD · 18.3% APY
+midas-rwa / USDC on Ethereum
+Base: 18.3%  ·  Rewards: n/a  ·  TVL: $19.7M
+
+Quoted APY is 11.3 points above a 7% lending benchmark.
+
+✅ real base yield (mostly not reward-token inflated)
+
+⚠️ protocol not on the established list; audit status not checked here
+
+Pool details: https://defillama.com/yields/pool/15cc07d7-3ffc-49e6-8500-deaeb414e32d
+
+Not financial advice.</summary>
+  </entry>
   <entry>
     <title>🐋 Whale Flow Alert · 2 large moves</title>
     <link href="https://t.me/sgnl_free/35993"/>
@@ -811,42 +848,6 @@ Landed-bundle tip percentiles right now:
 • 75th: 0.0004 SOL
 • 95th: 0.0020 SOL
 • 99th: 0.3825 SOL (~$38)
-
-Elevated tips indicate active MEV competition — searchers pricing block space.
-
-Statistical pattern. Not financial advice.
-
-#Solana #MEV #onchain</summary>
-  </entry>
-  <entry>
-    <title>🐋 Whale Flow Alert · 2 large moves</title>
-    <link href="https://t.me/sgnl_free/35945"/>
-    <id>tag:solgraveyard99.github.io,2026:msg-35945</id>
-    <updated>2026-12-01T04:33:18.581Z</updated>
-    <summary type="text">🐋 Whale Flow Alert · 2 large moves
-📊 In 6h: 37 $5M+ moves into tracked hot wallets ($572M) · 40 $5M+ moves out of tracked hot wallets ($682M).
-
-📥 5.3M USDT ($5.3M)  →  Binance hot 0x690c  0xf6a834…
-📤 5.0M USDT ($5.0M)  ←  Binance hot 0xf3e9  0xf8191d…
-
-last 7 days: $16536M into · $15603M out of tracked hot wallets
-
-Wallet labels: public address lists, unverified. Labels can be wrong.
-A move can be the exchange&apos;s own or a market maker&apos;s wallet, not customer money.
-Not financial advice.</summary>
-  </entry>
-  <entry>
-    <title>⚡ Elevated Jito tip floor</title>
-    <link href="https://t.me/sgnl_free/35944"/>
-    <id>tag:solgraveyard99.github.io,2026:msg-35944</id>
-    <updated>2026-12-01T04:31:42.434Z</updated>
-    <summary type="text">⚡ Elevated Jito tip floor
-
-Landed-bundle tip percentiles right now:
-• 50th: 0.0000 SOL
-• 75th: 0.0000 SOL
-• 95th: 0.0037 SOL
-• 99th: 0.0103 SOL (~$1)
 
 Elevated tips indicate active MEV competition — searchers pricing block space.
 
