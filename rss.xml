@@ -5,7 +5,25 @@
   <link href="https://solgraveyard99.github.io/sgnl-signals/"/>
   <link rel="self" href="https://solgraveyard99.github.io/sgnl-signals/rss.xml"/>
   <id>tag:solgraveyard99.github.io,2026:sgnl-signals</id>
-  <updated>2026-12-01T08:19:41.345Z</updated>
+  <updated>2026-12-01T08:24:41.346Z</updated>
+  <entry>
+    <title>🐋 Whale Flow Alert · 3 large moves</title>
+    <link href="https://t.me/sgnl_free/35996"/>
+    <id>tag:solgraveyard99.github.io,2026:msg-35996</id>
+    <updated>2026-12-01T08:23:17.292Z</updated>
+    <summary type="text">🐋 Whale Flow Alert · 3 large moves
+📊 In 6h: 43 $5M+ moves into tracked hot wallets ($544M) · 44 $5M+ moves out of tracked hot wallets ($572M).
+
+📥 28.0M USDT ($28.0M)  →  Binance hot 0x690c  0xeda5ed…
+📤 5.3M USDT ($5.3M)  ←  Coinbase 10  0x1e5db3…
+📤 5.0M USDC ($5.0M)  ←  Binance hot 0xce43  0xe754e6…
+
+last 7 days: $16464M into · $15450M out of tracked hot wallets
+
+Wallet labels: public address lists, unverified. Labels can be wrong.
+A move can be the exchange&apos;s own or a market maker&apos;s wallet, not customer money.
+Not financial advice.</summary>
+  </entry>
   <entry>
     <title>🐋 Whale Flow Alert · 3 large moves</title>
     <link href="https://t.me/sgnl_free/35995"/>
@@ -835,24 +853,5 @@ last 7 days: $16537M into · $15591M out of tracked hot wallets
 Wallet labels: public address lists, unverified. Labels can be wrong.
 A move can be the exchange&apos;s own or a market maker&apos;s wallet, not customer money.
 Not financial advice.</summary>
-  </entry>
-  <entry>
-    <title>⚡ Elevated Jito tip floor</title>
-    <link href="https://t.me/sgnl_free/35946"/>
-    <id>tag:solgraveyard99.github.io,2026:msg-35946</id>
-    <updated>2026-12-01T04:37:42.480Z</updated>
-    <summary type="text">⚡ Elevated Jito tip floor
-
-Landed-bundle tip percentiles right now:
-• 50th: 0.0001 SOL
-• 75th: 0.0004 SOL
-• 95th: 0.0020 SOL
-• 99th: 0.3825 SOL (~$38)
-
-Elevated tips indicate active MEV competition — searchers pricing block space.
-
-Statistical pattern. Not financial advice.
-
-#Solana #MEV #onchain</summary>
   </entry>
 </feed>
