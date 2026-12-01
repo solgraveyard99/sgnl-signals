@@ -5,7 +5,43 @@
   <link href="https://solgraveyard99.github.io/sgnl-signals/"/>
   <link rel="self" href="https://solgraveyard99.github.io/sgnl-signals/rss.xml"/>
   <id>tag:solgraveyard99.github.io,2026:sgnl-signals</id>
-  <updated>2026-12-01T20:14:41.386Z</updated>
+  <updated>2026-12-01T20:19:41.390Z</updated>
+  <entry>
+    <title>🐋 Whale Flow Alert · 2 large moves</title>
+    <link href="https://t.me/sgnl_free/36111"/>
+    <id>tag:solgraveyard99.github.io,2026:msg-36111</id>
+    <updated>2026-12-01T20:18:19.252Z</updated>
+    <summary type="text">🐋 Whale Flow Alert · 2 large moves
+📊 In 6h: 51 $5M+ moves into tracked hot wallets ($986M) · 55 $5M+ moves out of tracked hot wallets ($959M).
+
+📥 9.3M USDC ($9.3M)  →  Binance hot 0xce43  0x2f9e11…
+📤 4880 ETH ($8.2M)  ←  Coinbase Prime 1  0x96bc6b…
+
+last 7 days: $16601M into · $15600M out of tracked hot wallets
+
+Wallet labels: public address lists, unverified. Labels can be wrong.
+A move can be the exchange&apos;s own or a market maker&apos;s wallet, not customer money.
+Not financial advice.</summary>
+  </entry>
+  <entry>
+    <title>💰 ETH/LST YIELD · 18.8% APY</title>
+    <link href="https://t.me/sgnl_free/36110"/>
+    <id>tag:solgraveyard99.github.io,2026:msg-36110</id>
+    <updated>2026-12-01T20:14:42.200Z</updated>
+    <summary type="text">💰 ETH/LST YIELD · 18.8% APY
+vesper / STETH on Ethereum
+Base: 18.8%  ·  Rewards: 0.0%  ·  TVL: $10.7M
+
+Quoted APY is 14.8 points above a 4% lending benchmark.
+
+✅ real base yield (mostly not reward-token inflated)
+
+⚠️ protocol not on the established list; audit status not checked here
+
+Pool details: https://defillama.com/yields/pool/9b473092-6f2d-4fe6-af5a-f746b77ef5a0
+
+Not financial advice.</summary>
+  </entry>
   <entry>
     <title>🐋 Whale Flow Alert · 1 large move</title>
     <link href="https://t.me/sgnl_free/36109"/>
@@ -813,37 +849,6 @@ last 7 days: $16525M into · $15574M out of tracked hot wallets
 
 Wallet labels: public address lists, unverified. Labels can be wrong.
 A move can be the exchange&apos;s own or a market maker&apos;s wallet, not customer money.
-Not financial advice.</summary>
-  </entry>
-  <entry>
-    <title>🐋 Whale Flow Alert · 4 large moves</title>
-    <link href="https://t.me/sgnl_free/36061"/>
-    <id>tag:solgraveyard99.github.io,2026:msg-36061</id>
-    <updated>2026-12-01T15:03:17.679Z</updated>
-    <summary type="text">🐋 Whale Flow Alert · 4 large moves
-📊 In 6h: 60 $5M+ moves into tracked hot wallets ($929M) · 46 $5M+ moves out of tracked hot wallets ($769M).
-
-📤 26646 ETH ($45.5M)  ←  OKX 167  0x9c22a4…
-📤 26.8M USDC ($26.8M)  ←  Coinbase 10  0x5435bc…
-📤 13.8M USDC ($13.8M)  ←  Coinbase 10  0x5435bc…
-📤 6.8M USDC ($6.8M)  ←  Coinbase 10  0x6a6cc8…
-
-last 7 days: $16525M into · $15539M out of tracked hot wallets
-
-Wallet labels: public address lists, unverified. Labels can be wrong.
-A move can be the exchange&apos;s own or a market maker&apos;s wallet, not customer money.
-Not financial advice.</summary>
-  </entry>
-  <entry>
-    <title>⛽🟢 Low gas right now</title>
-    <link href="https://t.me/sgnl_free/36060"/>
-    <id>tag:solgraveyard99.github.io,2026:msg-36060</id>
-    <updated>2026-12-01T14:59:40.689Z</updated>
-    <summary type="text">⛽🟢 Low gas right now
-Fast: 0.736247007 gwei  ·  Safe: 0.669313776 gwei
-
-A cheaper time for routine transactions you already planned, for example revoking old token approvals.
-Never claim an &quot;airdrop&quot; from a link someone sends you.
 Not financial advice.</summary>
   </entry>
 </feed>
