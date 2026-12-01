@@ -5,7 +5,23 @@
   <link href="https://solgraveyard99.github.io/sgnl-signals/"/>
   <link rel="self" href="https://solgraveyard99.github.io/sgnl-signals/rss.xml"/>
   <id>tag:solgraveyard99.github.io,2026:sgnl-signals</id>
-  <updated>2026-12-01T17:59:41.374Z</updated>
+  <updated>2026-12-01T18:04:41.386Z</updated>
+  <entry>
+    <title>🐋 Whale Flow Alert · 1 large move</title>
+    <link href="https://t.me/sgnl_free/36096"/>
+    <id>tag:solgraveyard99.github.io,2026:msg-36096</id>
+    <updated>2026-12-01T18:03:17.434Z</updated>
+    <summary type="text">🐋 Whale Flow Alert · 1 large move
+📊 In 6h: 64 $5M+ moves into tracked hot wallets ($1201M) · 61 $5M+ moves out of tracked hot wallets ($1048M).
+
+📤 35.7M USDC ($35.7M)  ←  Kraken: Hot Wallet 4  0x2744df…
+
+last 7 days: $16639M into · $15559M out of tracked hot wallets
+
+Wallet labels: public address lists, unverified. Labels can be wrong.
+A move can be the exchange&apos;s own or a market maker&apos;s wallet, not customer money.
+Not financial advice.</summary>
+  </entry>
   <entry>
     <title>🐋 Whale Flow Alert · 4 large moves</title>
     <link href="https://t.me/sgnl_free/36095"/>
@@ -831,19 +847,5 @@ last 7 days: $16525M into · $15625M out of tracked hot wallets
 Wallet labels: public address lists, unverified. Labels can be wrong.
 A move can be the exchange&apos;s own or a market maker&apos;s wallet, not customer money.
 Not financial advice.</summary>
-  </entry>
-  <entry>
-    <title>⛽ Gas Check · 24h</title>
-    <link href="https://t.me/sgnl_free/36046"/>
-    <id>tag:solgraveyard99.github.io,2026:msg-36046</id>
-    <updated>2026-12-01T13:44:41.456Z</updated>
-    <summary type="text">⛽ Gas Check · 24h
-
-Right now: 0.246851106 gwei (fast)  ·  🟢 cheap
-Safe: 0.216851106  ·  Propose: 0.216951106  ·  BaseFee: 0.2169
-
-24h range: 0.04–2.27 gwei  (avg 0.22)
-
-Simple transfer cost now: ~$0.0130</summary>
   </entry>
 </feed>
