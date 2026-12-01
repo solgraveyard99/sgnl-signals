@@ -5,7 +5,46 @@
   <link href="https://solgraveyard99.github.io/sgnl-signals/"/>
   <link rel="self" href="https://solgraveyard99.github.io/sgnl-signals/rss.xml"/>
   <id>tag:solgraveyard99.github.io,2026:sgnl-signals</id>
-  <updated>2026-12-01T17:39:41.379Z</updated>
+  <updated>2026-12-01T17:44:41.392Z</updated>
+  <entry>
+    <title>🐋 Whale Flow Alert · 4 large moves</title>
+    <link href="https://t.me/sgnl_free/36095"/>
+    <id>tag:solgraveyard99.github.io,2026:msg-36095</id>
+    <updated>2026-12-01T17:43:22.722Z</updated>
+    <summary type="text">🐋 Whale Flow Alert · 4 large moves
+📊 In 6h: 67 $5M+ moves into tracked hot wallets ($1231M) · 61 $5M+ moves out of tracked hot wallets ($1043M).
+
+📤 29.0M USDC ($29.0M)  ←  Coinbase Prime 1  0x52cebb…
+📤 10.0M USDC ($10.0M)  ←  Binance hot 0xce43  0x32c488…
+📥 10.0M USDC ($10.0M)  →  Coinbase Prime 1  0x32c488…
+📥 6.0M USDC ($6.0M)  →  Binance hot 0xce43  0xa64fd6…
+
+last 7 days: $16694M into · $15555M out of tracked hot wallets
+
+Wallet labels: public address lists, unverified. Labels can be wrong.
+A move can be the exchange&apos;s own or a market maker&apos;s wallet, not customer money.
+Not financial advice.</summary>
+  </entry>
+  <entry>
+    <title>🌉 BRIDGE FLOW · Base</title>
+    <link href="https://t.me/sgnl_free/36094"/>
+    <id>tag:solgraveyard99.github.io,2026:msg-36094</id>
+    <updated>2026-12-01T17:39:45.714Z</updated>
+    <summary type="text">🌉 BRIDGE FLOW · Base
+Net 1h: -$165.9M (ETH ← Base)
+Bridge TVL: 1002K ETH · $1.69B
+
+24h cross-L2 breakdown:
+  🔵 Arbitrum: +$574K
+  🟣 Polygon: -$4K
+  🟦 Base: -$146.5M
+
+Net bridge balance change: -$165.9M over 1h. Balance changes include user deposits, withdrawals and bridge operations.
+On-chain observation, not advice.
+
+📲 t.me/sgnl_free
+💬 discord.gg/zYJ9gKRych</summary>
+  </entry>
   <entry>
     <title>🐋 Whale Flow Alert · 1 large move</title>
     <link href="https://t.me/sgnl_free/36093"/>
@@ -806,37 +845,5 @@ Safe: 0.216851106  ·  Propose: 0.216951106  ·  BaseFee: 0.2169
 24h range: 0.04–2.27 gwei  (avg 0.22)
 
 Simple transfer cost now: ~$0.0130</summary>
-  </entry>
-  <entry>
-    <title>🐋 Whale Flow Alert · 1 large move</title>
-    <link href="https://t.me/sgnl_free/36045"/>
-    <id>tag:solgraveyard99.github.io,2026:msg-36045</id>
-    <updated>2026-12-01T13:43:45.522Z</updated>
-    <summary type="text">🐋 Whale Flow Alert · 1 large move
-📊 In 6h: 59 $5M+ moves into tracked hot wallets ($890M) · 44 $5M+ moves out of tracked hot wallets ($654M).
-
-📥 16.1M USDC ($16.1M)  →  Coinbase Prime 1  0x52cebb…
-
-last 7 days: $16543M into · $15625M out of tracked hot wallets
-
-Wallet labels: public address lists, unverified. Labels can be wrong.
-A move can be the exchange&apos;s own or a market maker&apos;s wallet, not customer money.
-Not financial advice.</summary>
-  </entry>
-  <entry>
-    <title>🐋 Whale Flow Alert · 1 large move</title>
-    <link href="https://t.me/sgnl_free/36044"/>
-    <id>tag:solgraveyard99.github.io,2026:msg-36044</id>
-    <updated>2026-12-01T13:38:17.309Z</updated>
-    <summary type="text">🐋 Whale Flow Alert · 1 large move
-📊 In 6h: 58 $5M+ moves into tracked hot wallets ($873M) · 46 $5M+ moves out of tracked hot wallets ($668M).
-
-📤 15.0M USDC ($15.0M)  ←  Coinbase Prime 1  0x964978…
-
-last 7 days: $16543M into · $15615M out of tracked hot wallets
-
-Wallet labels: public address lists, unverified. Labels can be wrong.
-A move can be the exchange&apos;s own or a market maker&apos;s wallet, not customer money.
-Not financial advice.</summary>
   </entry>
 </feed>
