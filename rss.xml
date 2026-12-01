@@ -5,7 +5,44 @@
   <link href="https://solgraveyard99.github.io/sgnl-signals/"/>
   <link rel="self" href="https://solgraveyard99.github.io/sgnl-signals/rss.xml"/>
   <id>tag:solgraveyard99.github.io,2026:sgnl-signals</id>
-  <updated>2026-12-01T06:39:41.349Z</updated>
+  <updated>2026-12-01T06:44:41.340Z</updated>
+  <entry>
+    <title>🐋 Whale Flow Alert · 3 large moves</title>
+    <link href="https://t.me/sgnl_free/35974"/>
+    <id>tag:solgraveyard99.github.io,2026:msg-35974</id>
+    <updated>2026-12-01T06:43:17.155Z</updated>
+    <summary type="text">🐋 Whale Flow Alert · 3 large moves
+📊 In 6h: 36 $5M+ moves into tracked hot wallets ($461M) · 34 $5M+ moves out of tracked hot wallets ($548M).
+
+📥 49.1M USDC ($49.1M)  →  Coinbase 10  0x6a6cc8…
+📥 5.5M USDC ($5.5M)  →  Coinbase 10  0x5435bc…
+📥 5.0M USDT ($5.0M)  →  Binance hot 0x690c  0xecf0e8…
+
+last 7 days: $16470M into · $15434M out of tracked hot wallets
+
+Wallet labels: public address lists, unverified. Labels can be wrong.
+A move can be the exchange&apos;s own or a market maker&apos;s wallet, not customer money.
+Not financial advice.</summary>
+  </entry>
+  <entry>
+    <title>⚡ Elevated Jito tip floor</title>
+    <link href="https://t.me/sgnl_free/35973"/>
+    <id>tag:solgraveyard99.github.io,2026:msg-35973</id>
+    <updated>2026-12-01T06:42:56.912Z</updated>
+    <summary type="text">⚡ Elevated Jito tip floor
+
+Landed-bundle tip percentiles right now:
+• 50th: 0.0000 SOL
+• 75th: 0.0009 SOL
+• 95th: 0.0162 SOL
+• 99th: 0.0630 SOL (~$6)
+
+Elevated tips indicate active MEV competition — searchers pricing block space.
+
+Statistical pattern. Not financial advice.
+
+#Solana #MEV #onchain</summary>
+  </entry>
   <entry>
     <title>🐋 Whale Flow Alert · 1 large move</title>
     <link href="https://t.me/sgnl_free/35972"/>
@@ -802,37 +839,6 @@ Not financial advice.</summary>
 📤 5.4M USDT ($5.4M)  ←  Bybit 25  0x58c641…
 
 last 7 days: $16535M into · $15519M out of tracked hot wallets
-
-Wallet labels: public address lists, unverified. Labels can be wrong.
-A move can be the exchange&apos;s own or a market maker&apos;s wallet, not customer money.
-Not financial advice.</summary>
-  </entry>
-  <entry>
-    <title>🟠 Concern · First Digital USD (FDUSD)</title>
-    <link href="https://t.me/sgnl_free/35924"/>
-    <id>tag:solgraveyard99.github.io,2026:msg-35924</id>
-    <updated>2026-12-01T02:04:40.086Z</updated>
-    <summary type="text">🟠 Concern · First Digital USD (FDUSD)
-Price: $0.9943  (↓ 0.566% below peg)
-24h change: -0.041%
-Duration: 1314h 46min off-peg
-
-Larger deviation from peg.
-Deviations can come from thin liquidity, redemptions or venue pricing.
-
-Source: CoinGecko cross-exchange avg · Not financial advice</summary>
-  </entry>
-  <entry>
-    <title>🐋 Whale Flow Alert · 1 large move</title>
-    <link href="https://t.me/sgnl_free/35923"/>
-    <id>tag:solgraveyard99.github.io,2026:msg-35923</id>
-    <updated>2026-12-01T02:03:37.375Z</updated>
-    <summary type="text">🐋 Whale Flow Alert · 1 large move
-📊 In 6h: 43 $5M+ moves into tracked hot wallets ($751M) · 38 $5M+ moves out of tracked hot wallets ($638M).
-
-📤 31.9M USDC ($31.9M)  ←  Kraken: Hot Wallet 4  0x2744df…
-
-last 7 days: $16535M into · $15494M out of tracked hot wallets
 
 Wallet labels: public address lists, unverified. Labels can be wrong.
 A move can be the exchange&apos;s own or a market maker&apos;s wallet, not customer money.
