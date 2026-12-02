@@ -5,7 +5,45 @@
   <link href="https://solgraveyard99.github.io/sgnl-signals/"/>
   <link rel="self" href="https://solgraveyard99.github.io/sgnl-signals/rss.xml"/>
   <id>tag:solgraveyard99.github.io,2026:sgnl-signals</id>
-  <updated>2026-12-02T00:49:41.405Z</updated>
+  <updated>2026-12-02T00:54:41.395Z</updated>
+  <entry>
+    <title>⚡ Elevated Jito tip floor</title>
+    <link href="https://t.me/sgnl_free/36161"/>
+    <id>tag:solgraveyard99.github.io,2026:msg-36161</id>
+    <updated>2026-12-02T00:53:42.859Z</updated>
+    <summary type="text">⚡ Elevated Jito tip floor
+
+Landed-bundle tip percentiles right now:
+• 50th: 0.0000 SOL
+• 75th: 0.0000 SOL
+• 95th: 0.0008 SOL
+• 99th: 0.0249 SOL (~$2)
+
+Elevated tips indicate active MEV competition — searchers pricing block space.
+
+Statistical pattern. Not financial advice.
+
+#Solana #MEV #onchain</summary>
+  </entry>
+  <entry>
+    <title>⚡ Elevated Jito tip floor</title>
+    <link href="https://t.me/sgnl_free/36160"/>
+    <id>tag:solgraveyard99.github.io,2026:msg-36160</id>
+    <updated>2026-12-02T00:49:42.827Z</updated>
+    <summary type="text">⚡ Elevated Jito tip floor
+
+Landed-bundle tip percentiles right now:
+• 50th: 0.0000 SOL
+• 75th: 0.0000 SOL
+• 95th: 0.0010 SOL
+• 99th: 0.0445 SOL (~$4)
+
+Elevated tips indicate active MEV competition — searchers pricing block space.
+
+Statistical pattern. Not financial advice.
+
+#Solana #MEV #onchain</summary>
+  </entry>
   <entry>
     <title>🐋 Whale Flow Alert · 3 large moves</title>
     <link href="https://t.me/sgnl_free/36159"/>
@@ -800,42 +838,6 @@ last 7 days: $16610M into · $15601M out of tracked hot wallets
 
 Wallet labels: public address lists, unverified. Labels can be wrong.
 A move can be the exchange&apos;s own or a market maker&apos;s wallet, not customer money.
-Not financial advice.</summary>
-  </entry>
-  <entry>
-    <title>🐋 Whale Flow Alert · 2 large moves</title>
-    <link href="https://t.me/sgnl_free/36111"/>
-    <id>tag:solgraveyard99.github.io,2026:msg-36111</id>
-    <updated>2026-12-01T20:18:19.252Z</updated>
-    <summary type="text">🐋 Whale Flow Alert · 2 large moves
-📊 In 6h: 51 $5M+ moves into tracked hot wallets ($986M) · 55 $5M+ moves out of tracked hot wallets ($959M).
-
-📥 9.3M USDC ($9.3M)  →  Binance hot 0xce43  0x2f9e11…
-📤 4880 ETH ($8.2M)  ←  Coinbase Prime 1  0x96bc6b…
-
-last 7 days: $16601M into · $15600M out of tracked hot wallets
-
-Wallet labels: public address lists, unverified. Labels can be wrong.
-A move can be the exchange&apos;s own or a market maker&apos;s wallet, not customer money.
-Not financial advice.</summary>
-  </entry>
-  <entry>
-    <title>💰 ETH/LST YIELD · 18.8% APY</title>
-    <link href="https://t.me/sgnl_free/36110"/>
-    <id>tag:solgraveyard99.github.io,2026:msg-36110</id>
-    <updated>2026-12-01T20:14:42.200Z</updated>
-    <summary type="text">💰 ETH/LST YIELD · 18.8% APY
-vesper / STETH on Ethereum
-Base: 18.8%  ·  Rewards: 0.0%  ·  TVL: $10.7M
-
-Quoted APY is 14.8 points above a 4% lending benchmark.
-
-✅ real base yield (mostly not reward-token inflated)
-
-⚠️ protocol not on the established list; audit status not checked here
-
-Pool details: https://defillama.com/yields/pool/9b473092-6f2d-4fe6-af5a-f746b77ef5a0
-
 Not financial advice.</summary>
   </entry>
 </feed>
